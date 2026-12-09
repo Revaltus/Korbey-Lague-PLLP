@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "categories": [
+    {
+      "id": "c-cf23ee",
+      "name": "Construction",
+      "slug": "construction"
+    },
+    {
+      "id": "c-943fcd",
+      "name": "Manufacturing & Distribution",
+      "slug": "manufacturing-distribution"
+    },
+    {
+      "id": "c-98308a",
+      "name": "Physical Therapy & Medical Practices",
+      "slug": "physical-therapy-medical-practices"
+    },
+    {
+      "id": "c-3bf197",
+      "name": "Hospitality",
+      "slug": "hospitality"
+    },
+    {
+      "id": "c-21dbd5",
+      "name": "Non-Profits",
+      "slug": "non-profits"
+    },
+    {
+      "id": "c-3af6ab",
+      "name": "Professional Services",
+      "slug": "professional-services"
+    }
+  ]
+}

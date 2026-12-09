@@ -1,24 +1,48 @@
 {
   "firm": {
     "name": "Korbey Lague PLLP",
-    "shortName": "Korbey Lague",
-    "tagline": "CPAs you can talk to",
-    "foundingYear": "1972"
+    "tagline": "Standing beside you as your most trusted financial ally",
+    "foundingYear": "None"
   },
   "contact": {
-    "address": { "street": "123 Main St", "city": "Tyngsborough", "state": "MA", "zip": "01879" },
-    "phone": "978-555-0100",
-    "email": "info@korbeylague.com"
+    "phone": "(978) 649-2155",
+    "fax": "(978) 649-2160",
+    "email": "info@korbeylague.com",
+    "hours": "Tax Season (February to April 15): Mon-Fri 9 a.m.-5 p.m.; Sat 9 a.m.-Noon; Sun closed. Outside Tax Season: Mon-Thu 9 a.m.-3 p.m.; Fri by appointment only; Sat-Sun closed."
   },
   "palette": {
-    "primary": "#003B71",
-    "secondary": "#6C7278",
-    "complementary": "#B8422E",
-    "action": "#00C1DE",
-    "nearBlack": "#1A1C1E",
-    "nearWhite": "#F7F5F2"
+    "primary": "#6b2857",
+    "secondary": "#aa9d34",
+    "complementary": "#f9dfef",
+    "action": "#9f6700",
+    "nearBlack": "#1f151b",
+    "nearWhite": "#fdf9fb"
   },
-  "social": [],
+  "social": [
+    {
+      "platform": "facebook",
+      "url": "https://www.facebook.com/korbeylaguepllp"
+    },
+    {
+      "platform": "instagram",
+      "url": "https://www.instagram.com/korbeylague/"
+    },
+    {
+      "platform": "linkedin",
+      "url": "https://www.linkedin.com/company/korbey-lague-pllp/%20"
+    },
+    {
+      "platform": "other",
+      "url": "https://www.yelp.com/biz/korbey-lague-tyngsborough%20"
+    },
+    {
+      "platform": "googleMaps",
+      "url": "https://maps.google.com/?cid=11507084151267585560&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    }
+  ],
   "certifications": [],
-  "logo": { "primary": "", "alt": "Korbey Lague PLLP logo" }
+  "logo": {
+    "primary": "KorbeyLague_logo.png",
+    "alt": "Korbey Lague PLLP logo"
+  }
 }
