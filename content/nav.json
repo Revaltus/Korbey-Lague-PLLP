@@ -1,20 +1,68 @@
 {
   "primary": [
     {
-      "label": "Services",
-      "url": "/services"
+      "url": "/contact",
+      "label": "Schedule a conversation with our team"
     },
     {
-      "label": "About",
-      "url": "/about"
+      "url": "/privacy-policy",
+      "label": "Privacy policy"
     },
     {
-      "label": "Resources",
-      "url": "/resources"
+      "url": "/services/managed-advisory-services",
+      "label": "Managed Advisory Services"
     },
     {
-      "label": "Contact",
-      "url": "/contact"
+      "url": "/services/succession-growth-advisory",
+      "label": "Succession and Growth Advisory"
+    },
+    {
+      "url": "/services/technology-services",
+      "label": "Technology Services"
+    },
+    {
+      "url": "/services/cpa-services",
+      "label": "Core CPA Services"
+    },
+    {
+      "url": "/industries/construction",
+      "label": "Construction Accounting & Tax Services"
+    },
+    {
+      "url": "/industries/hospitality",
+      "label": "Hospitality Accounting & CFO Services"
+    },
+    {
+      "url": "/industries/manufacturing-distribution",
+      "label": "Manufacturing Accounting & CFO Services"
+    },
+    {
+      "url": "/industries/non-profits",
+      "label": "Non-profit Accounting & CFO Services"
+    },
+    {
+      "url": "/industries/physical-therapy-medical-practices",
+      "label": "Medical Practice Accounting & CFO Services"
+    },
+    {
+      "url": "/industries/professional-services",
+      "label": "Professional Services Accounting & CFO"
+    },
+    {
+      "url": "/about-us/meet-the-team",
+      "label": "Meet Our Strategic CPA Team"
+    },
+    {
+      "url": "/about-us/our-vision",
+      "label": "Our Values & Vision"
+    },
+    {
+      "url": "/resources/insights",
+      "label": "Resources Gallery"
     }
-  ]
+  ],
+  "cta": {
+    "label": "Schedule a consultation",
+    "url": "/contact"
+  }
 }
