@@ -102,6 +102,6 @@ Use November to confirm your provider’s deadlines, finalize bonus plans, gathe
 
 Our team is happy to help identify taxable benefits, review unusual payments and coordinate the year-end reconciliation. A few organized conversations in November can prevent corrected forms, additional fees and a last-minute rush after the holidays.
 
-**Ready for a calmer year-end?** [Book a November payroll review with our team](/contact) and we'll help you sort out bonuses, taxable benefits, and W-2 details before the final payroll run.
+**Ready for a calmer year-end?** [Book a payroll review with our team](/contact) and we'll help you sort out bonuses, taxable benefits, and W-2 details before the final payroll run.
 
 
