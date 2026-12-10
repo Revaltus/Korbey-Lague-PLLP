@@ -4,18 +4,18 @@ slug: is-your-business-starting-the-new-year-expired-the-year-end
 date: 2026-12-10
 content_type: blog
 author: "Kelsey Korbey, CPA"
-excerpt: "Lapsed licenses, stale registrations, and January 31 payroll deadlines can put a contractor out of good standing on day one. Here is a practical year-end checklist for Massachusetts and New Hampshire construction businesses."
+excerpt: "Insurance policies, auto-renewing contracts, licenses, and state filings all run on their own clocks. Here is how to gather them into one spreadsheet and calendar in December so your business starts January in good standing."
 image: contractor-reviewing-permits-job-site-office.jpg
 image_alt: "Contractor reviewing permits and paperwork at a construction job site"
-tags: ["Construction", "Year-End Planning", "Compliance", "Payroll"]
+tags: ["Year-End Planning", "Compliance", "Business Renewals"]
 categories: [c-cf23ee]
-meta_title: "Year-End Business Compliance Checklist for Contractors"
-meta_description: "A year-end business compliance checklist for Massachusetts and New Hampshire contractors: licenses, annual reports, insurance, 1099s and January deadlines."
-target_keyword: "year-end business compliance checklist"
-secondary_keywords: ["business license renewal deadlines", "annual report filing requirements", "new year tax deadlines for small business", "business good standing", "year-end business compliance checklist for Construction"]
+meta_title: "Year-End Business Renewal Checklist: Licenses, Insurance"
+meta_description: "Track insurance, contract, license, and state filing renewals in one spreadsheet and calendar this December, so your business starts January in good standing."
+target_keyword: "year-end business renewal checklist"
+secondary_keywords: ["business license renewal deadlines", "annual report filing requirements", "business insurance renewal review", "automatic contract renewal deadlines", "business compliance calendar"]
 canonical_url: https://korbeylague.flywheelsites.com/resources/is-your-business-starting-the-new-year-expired-the-year-end
 schema_markup: "FAQPage"
-answer_block: "A year-end business compliance checklist confirms that your licenses, state annual reports, insurance, bonding, payroll filings, and estimated taxes are current before January 1. For contractors, the biggest risks are lapsed trade licenses and registrations, missing subcontractor W-9s and insurance certificates, and the January 31 W-2, 1099-NEC, and Form 941 deadlines. A 45-minute audit in December prevents most penalties."
+answer_block: "A year-end business renewal checklist gathers your insurance policies, contracts and leases with automatic renewals, licenses and permits, and state annual reports into one spreadsheet, then puts the key dates on a shared calendar with an accountable person and a backup for each. Doing this in December, or at your fiscal year-end, lets you confirm what is due and schedule the next step before a lapse or missed filing becomes an urgent problem."
 ---
 First of all, let’s come clean: As accountants, we’re kinda nerdy about spreadsheets. They’re beautiful things. And here’s a great suggestion about how you, too, can know the joy of using one of these useful tools to organize yet another business problem, managing calendar-dependent actions for critical business actions.
 
