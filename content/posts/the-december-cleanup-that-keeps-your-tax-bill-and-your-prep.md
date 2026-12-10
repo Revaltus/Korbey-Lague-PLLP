@@ -75,7 +75,7 @@ A useful approach is to organize records by year and type, with clear filenames 
 
 ## Leave a short list of questions for your tax preparer
 
-Some items may remain uncertain after your review. Rather than delaying the entire cleanup, make a concise list. It might include items such as these:
+Some items may remain uncertain after your review. That's normal, and it's exactly what your [tax preparer](/services/core-cpa-services) is there for. Rather than delaying the entire cleanup, make a concise list. It might include items such as these:
 
 - Large equipment purchases
 - Personal charges paid from business accounts
@@ -83,6 +83,8 @@ Some items may remain uncertain after your review. Rather than delaying the enti
 - Transactions without a clear business purpose
 
 Include the amount, date, account, and what you’ve already checked. That gives your preparer a useful starting point and helps distinguish a real accounting question from a missing receipt or an easily corrected entry.
+
+Equipment purchases are a good example of something to raise early. Timing is a tax planning question, not just a bookkeeping one, and our Core CPA Services cover tax planning and preparation year-round, so you don't have to wait until tax season to ask.
 
 ## Make it a December habit
 
