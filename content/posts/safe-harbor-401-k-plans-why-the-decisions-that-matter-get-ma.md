@@ -4,18 +4,18 @@ slug: safe-harbor-401-k-plans-why-the-decisions-that-matter-get-ma
 date: 2026-12-10
 content_type: blog
 author: "Korbey Lague PLLP"
-excerpt: "Safe harbor notice dates, testing fixes, and contribution cutoffs all close before the holidays. Here is what Massachusetts and New Hampshire contractors should settle in November."
+excerpt: "Safe harbor notice dates, testing fixes, and contribution cutoffs all close before the holidays. Here is what Massachusetts and New Hampshire business owners should settle in November."
 image: contractor-reviewing-plans-job-site.jpg
 image_alt: "Construction contractor reviewing paperwork at a job site before year-end"
 tags: ["401(k) planning", "Construction", "Year-end tax planning", "Retirement plans"]
 categories: [c-cf23ee, c-3af6ab]
-meta_title: "Safe Harbor 401(k) Deadlines for Construction Companies"
-meta_description: "Safe harbor 401(k) deadlines hit before December. See the notice windows, testing fixes, and contribution cutoffs contractors in MA and NH should settle in November."
+meta_title: "Safe Harbor 401(k) Deadlines: Decide in November"
+meta_description: "Safe harbor 401(k) notice windows, contribution options, and late-year amendment cutoffs close before December 31. See what to settle in November."
 target_keyword: "safe harbor 401(k) deadlines"
-secondary_keywords: ["safe harbor 401(k) notice requirements", "year-end 401(k) planning", "401(k) nondiscrimination testing", "small business retirement plan tax deduction", "safe harbor 401(k) deadlines for Construction"]
+secondary_keywords: ["safe harbor 401(k) notice requirements", "year-end 401(k) planning", "401(k) nondiscrimination testing", "small business retirement plan tax deduction", "safe harbor 401(k) notice deadline for calendar-year plans"]
 canonical_url: https://korbeylague.flywheelsites.com/resources/safe-harbor-401-k-plans-why-the-decisions-that-matter-get-ma
 schema_markup: "BlogPosting"
-answer_block: "For a calendar-year plan, the safe harbor notice window for match plans runs from roughly early October to the first days of December, and the cheapest point to switch to a 3% nonelective safe harbor is about 30 days before year-end. Waiting past that can raise the required contribution to 4% of pay. Contractors should make the decision in November, using a year-end tax projection, and confirm details with their plan administrator."
+answer_block: "For a calendar-year plan, the safe harbor notice window for match plans runs from roughly early October to the first days of December, and the cheapest point to switch to a 3% nonelective safe harbor is about 30 days before year-end. Waiting past that can raise the required contribution to 4% of pay. Business owners should make the decision in November, using a year-end tax projection, and confirm details with their plan administrator."
 ---
 *By Korbey Lague PLLP, the strategic financial partner for business owners in Massachusetts, New Hampshire and across New England. We provide Managed Advisory Services, Technology Services, Succession & Growth Advisory, and Tax and Accounting services.*
 
