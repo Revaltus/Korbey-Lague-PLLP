@@ -16,6 +16,7 @@ secondary_keywords: ["December bookkeeping cleanup", "year-end tax planning", "r
 canonical_url: https://korbeylague.flywheelsites.com/resources/the-december-cleanup-that-keeps-your-tax-bill-and-your-prep
 schema_markup: "BlogPosting"
 answer_block: "A December bookkeeping cleanup means reconciling every bank, credit card, and loan account, separating personal expenses from business ones, clearing uncategorized transactions, and gathering supporting documents. Clearer records mean fewer follow-up questions from your tax preparer and less billable time spent on preventable cleanup."
+faq_block: [{"question":"When should I start a December bookkeeping cleanup?","answer":"Ideally you reconcile accounts all year and use December to catch up and spot unresolved issues before the final year-end close. If the books are behind, start with the most active accounts and the largest or least clear transactions, then work through the rest."},{"question":"What does it mean to reconcile an account?","answer":"Reconciling means matching recorded transactions to the statement, identifying legitimate timing differences such as outstanding checks and deposits in transit, and investigating missing, duplicate, or incorrect entries. After those differences and errors are handled, the adjusted balances should agree."},{"question":"How should loan payments be recorded?","answer":"Compare the recorded balance with the lender's statement and split each payment between principal, interest, and any fees. For an ordinary repayment, the principal reduces the loan balance rather than being an expense. Record interest and fees separately so your accountant can determine their treatment."},{"question":"What should I do with personal charges on a business account?","answer":"Identify them and mark them clearly in the books instead of leaving them in an expense category. The right way to record an owner's personal charge depends on the business's structure. If you're unsure, flag the item for your tax preparer rather than picking a category at random."},{"question":"Does a clean set of books lower my tax bill?","answer":"Not by itself. Clean books can't replace professional tax advice, but they make tax preparation more orderly, reduce avoidable follow-up questions, and give you a clearer picture of the business before you make decisions for the new year."},{"question":"Is reviewing bank and credit card accounts enough for year-end?","answer":"No. Under accrual accounting, income and expenses can belong to a period even when cash hasn't moved. Depending on your accounting method, your preparer may also need information about unpaid customer invoices, unpaid bills, inventory, and other year-end adjustments."}]
 ---
 Here it is, the tax preparer’s eternal question; maybe not as old as the Sphinx’s riddle, but often every bit as challenging to answer: “What was this expense for?”
 
@@ -105,3 +106,24 @@ You should have one for every subcontractor or vendor you pay for services, whet
 **Can I buy equipment in December and deduct it this year?**
 
 Often yes, but the equipment generally must be placed in service by December 31, not just ordered. Weigh the cash impact too: a deduction reduces your tax, but you still spend the money. The firm can model both sides before you sign the purchase order.
+
+<!-- block: faq-accordion -->
+## Frequently Asked Questions
+
+**Q: When should I start a December bookkeeping cleanup?**
+A: Ideally you reconcile accounts all year and use December to catch up and spot unresolved issues before the final year-end close. If the books are behind, start with the most active accounts and the largest or least clear transactions, then work through the rest.
+
+**Q: What does it mean to reconcile an account?**
+A: Reconciling means matching recorded transactions to the statement, identifying legitimate timing differences such as outstanding checks and deposits in transit, and investigating missing, duplicate, or incorrect entries. After those differences and errors are handled, the adjusted balances should agree.
+
+**Q: How should loan payments be recorded?**
+A: Compare the recorded balance with the lender's statement and split each payment between principal, interest, and any fees. For an ordinary repayment, the principal reduces the loan balance rather than being an expense. Record interest and fees separately so your accountant can determine their treatment.
+
+**Q: What should I do with personal charges on a business account?**
+A: Identify them and mark them clearly in the books instead of leaving them in an expense category. The right way to record an owner's personal charge depends on the business's structure. If you're unsure, flag the item for your tax preparer rather than picking a category at random.
+
+**Q: Does a clean set of books lower my tax bill?**
+A: Not by itself. Clean books can't replace professional tax advice, but they make tax preparation more orderly, reduce avoidable follow-up questions, and give you a clearer picture of the business before you make decisions for the new year.
+
+**Q: Is reviewing bank and credit card accounts enough for year-end?**
+A: No. Under accrual accounting, income and expenses can belong to a period even when cash hasn't moved. Depending on your accounting method, your preparer may also need information about unpaid customer invoices, unpaid bills, inventory, and other year-end adjustments.
