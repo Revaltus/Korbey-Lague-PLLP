@@ -16,6 +16,7 @@ secondary_keywords: ["bonus withholding rules", "company car taxable fringe bene
 canonical_url: https://korbeylague.flywheelsites.com/resources/the-november-payroll-audit-fix-bonus-withholding-company-car
 schema_markup: "BlogPosting"
 answer_block: "A November payroll review should confirm your payroll provider's year-end deadline, how bonuses are withheld, whether personal use of company vehicles and other taxable fringe benefits has been added to wages, how S corporation owner health insurance is reported, how year-end filings will be handled, and whether employee names, Social Security numbers, and payroll totals are accurate. Catching these items before the final payroll run helps avoid corrected W-2s and amended payroll returns."
+faq_block: [{"question":"Why is November the right time for a payroll checkup?","answer":"Gathering information in November gives your business time to value taxable benefits, confirm bonus amounts, correct employee records and meet the payroll provider's cutoff. It also reduces the risk of inaccurate W-2s, amended payroll returns and unpleasant surprises for employees."},{"question":"How are bonuses treated for payroll withholding?","answer":"Bonuses are taxable wages and generally are subject to federal income tax withholding, Social Security, Medicare and applicable state and local taxes. Decide whether the approved amount is gross or net, and explain the treatment to employees before payroll is processed. Your payroll provider and tax advisor can confirm which withholding method fits."},{"question":"Is personal use of a company vehicle taxable?","answer":"When an employee uses an employer-provided vehicle for personal purposes, the value of that use is generally taxable and must be included in wages. Commuting is usually personal use. The company needs reliable business and personal mileage records before the payroll cutoff to calculate the benefit."},{"question":"How is S corporation owner health insurance reported on the W-2?","answer":"Health and accident insurance premiums paid or reimbursed by an S corporation for certain owners generally require special W-2 treatment. Qualifying premiums are typically reported as wages for income tax purposes, while other payroll-tax treatment can differ. Your advisor can confirm how each box should be completed."}]
 ---
 
 *By Korbey Lague PLLP, the strategic financial partner for business owners in Massachusetts, New Hampshire and across New England. We provide Managed Advisory Services, Technology Services, Succession & Growth Advisory, and Tax and Accounting services.*
@@ -100,4 +101,17 @@ Our team is happy to help identify taxable benefits, review unusual payments and
 
 **Ready for a calmer year-end?** [Book a payroll review with our team](/contact) and we'll help you sort out bonuses, taxable benefits, and W-2 details before the final payroll run.
 
+<!-- block: faq-accordion -->
+## Frequently Asked Questions
 
+**Q: Why is November the right time for a payroll checkup?**
+A: Gathering information in November gives your business time to value taxable benefits, confirm bonus amounts, correct employee records and meet the payroll provider's cutoff. It also reduces the risk of inaccurate W-2s, amended payroll returns and unpleasant surprises for employees.
+
+**Q: How are bonuses treated for payroll withholding?**
+A: Bonuses are taxable wages and generally are subject to federal income tax withholding, Social Security, Medicare and applicable state and local taxes. Decide whether the approved amount is gross or net, and explain the treatment to employees before payroll is processed. Your payroll provider and tax advisor can confirm which withholding method fits.
+
+**Q: Is personal use of a company vehicle taxable?**
+A: When an employee uses an employer-provided vehicle for personal purposes, the value of that use is generally taxable and must be included in wages. Commuting is usually personal use. The company needs reliable business and personal mileage records before the payroll cutoff to calculate the benefit.
+
+**Q: How is S corporation owner health insurance reported on the W-2?**
+A: Health and accident insurance premiums paid or reimbursed by an S corporation for certain owners generally require special W-2 treatment. Qualifying premiums are typically reported as wages for income tax purposes, while other payroll-tax treatment can differ. Your advisor can confirm how each box should be completed.
