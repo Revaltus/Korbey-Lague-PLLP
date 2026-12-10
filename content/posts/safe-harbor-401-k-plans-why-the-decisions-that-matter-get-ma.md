@@ -60,6 +60,12 @@ One common design matches employee deferrals under a formula that satisfies the 
 
 The best fit depends on workforce participation, compensation levels, turnover, recruiting goals and cash flow. A matching formula may encourage employees to save, while a nonelective formula may provide more predictable testing relief and can benefit employees who are unable to defer. The projected cost should be calculated using current census and compensation data rather than a rough percentage of total payroll.
 
+## What this means for construction companies
+
+Contractors face a few wrinkles that make the contribution decision trickier. Seasonal cash flow, crews that grow and shrink with the job pipeline, and high turnover all affect which formula fits. A nonelective contribution is a fixed cost for every eligible employee, so it needs to hold up through a slow winter. A match costs less when fewer crew members defer.
+
+As a CPA for construction companies, we look at the plan alongside job profitability, equipment purchases and cash flow timing, so the contribution fits the way your business actually earns. Manufacturers, medical and physical therapy practices, and hospitality businesses deal with similar seasonality and workforce swings, and the same approach applies.
+
 ## Review more than the safe harbor formula
 
 A year-end plan review is also an opportunity to look at eligibility rules, entry dates, automatic enrollment, vesting, Roth features and the treatment of bonuses. Also review how current rules on Roth treatment of catch-up contributions may apply to your participants.
