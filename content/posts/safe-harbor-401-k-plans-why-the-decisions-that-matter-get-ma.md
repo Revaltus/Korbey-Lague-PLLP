@@ -17,90 +17,75 @@ canonical_url: https://korbeylague.flywheelsites.com/resources/safe-harbor-401-k
 schema_markup: "BlogPosting"
 answer_block: "For a calendar-year plan, the safe harbor notice window for match plans runs from roughly early October to the first days of December, and the cheapest point to switch to a 3% nonelective safe harbor is about 30 days before year-end. Waiting past that can raise the required contribution to 4% of pay. Contractors should make the decision in November, using a year-end tax projection, and confirm details with their plan administrator."
 ---
-Most contractors we meet in Massachusetts and New Hampshire are good at planning the work and bad at planning the paperwork around it. That is understandable. Crews are staffed, bids are out, and the last quarter is when jobs get pushed to close before the weather turns. Then December arrives, someone mentions the 401(k), and the person running the plan discovers that the window to make the cheapest fix closed a few weeks ago.
+November may not seem like a natural time to think about next year’s retirement plan. Business owners are usually focused on year-end sales, holiday schedules, tax planning and everything else that needs attention before December 31.
 
-Safe harbor 401(k) deadlines are not complicated, but they are unforgiving. Several of them land around the first days of December for a calendar-year plan, which means the real decisions belong in November. This post walks through which dates matter, why construction companies get caught more than most, and what to ask before the holidays eat your calendar.
+For many employers, however, November is an important 401(k) planning month. A calendar-year plan that uses certain safe harbor features may need to provide eligible employees with an annual notice 30 to 90 days before the new plan year begins. For a January 1, 2027 plan year, the usual notice window is October 3 through December 2, 2026. Plan administrators and service providers often need decisions well before then so they have time to prepare documents and distribute the notice properly.
 
-One caution before we start. Plan rules vary by plan type (traditional safe harbor versus a QACA, a 3% nonelective contribution versus a match), and SECURE 2.0 has changed eligibility and start-date rules in the last few years. Treat this as a planning guide and confirm the specifics with your plan administrator or third-party administrator.
+The rules are not identical for every safe harbor plan. Some plans are required to provide an annual safe harbor notice, while others may not. Regardless, November is a practical time for business owners to review the plan, understand the available choices and coordinate any changes with their advisors. We’ve outlined some considerations to help you:
 
-## What a safe harbor plan does for a contractor
+## Understand what safe harbor means
 
-A standard 401(k) has to pass annual nondiscrimination tests. The tests compare how much the highly compensated employees (usually owners and top earners) defer against how much everyone else defers. If your field crew contributes little and you contribute a lot, the plan fails, and the excess gets refunded to the owners as taxable income.
+A Safe Harbor 401(k) mostly works like a traditional 401(k). Employees defer part of their paycheck into a tax-advantaged account and invest it in funds of their choosing. The difference is on the employer side: the employer commits to a required contribution, and in exchange, the plan is automatically treated as passing certain IRS nondiscrimination testing requirements.
 
-A safe harbor plan skips that testing in exchange for a required employer contribution. Depending on the design, that is one of the following:
+You see, traditional 401(k) plans generally need to undergo annual nondiscrimination testing to ensure the plan does not disproportionately benefit highly compensated employees. If rank-and-file employees defer relatively little, owners and other highly compensated employees may have their own contributions limited or returned.
 
-- A nonelective contribution of 3% of pay to every eligible employee, whether or not they defer anything.
-- A basic match of 100% of the first 3% an employee defers plus 50% of the next 2%, which tops out at 4% of pay.
-- An enhanced match that is at least as generous as the basic match.
-- A QACA design, which adds automatic enrollment and allows a two-year vesting schedule.
+A safe harbor plan can avoid certain annual nondiscrimination tests when it follows prescribed contribution, vesting and notice rules. In exchange, the employer generally makes either a qualifying matching contribution or a nonelective contribution for eligible employees.
 
-The contribution is deductible, and for a business with owners who want to defer heavily, that trade is often worth it. For the current limits on employee deferrals and total contributions, check the [IRS 401(k) plan overview](https://www.irs.gov/retirement-plans/plan-sponsor/401k-plan-overview), since the numbers adjust most years.
+That tradeoff can be attractive to owners who want greater certainty about their ability to maximize salary deferrals. It may also help the business provide a more competitive benefit. Safe harbor status does not increase the statutory contribution limits, however. Nor is it automatic; the plan document, employer contributions and administrative practices must all satisfy the applicable requirements.
 
-## Why construction companies fail testing more often
+## Know which plans require an annual notice
 
-Construction payrolls make the testing problem worse. A typical contractor has a few owners or office staff earning well above average and a larger group of laborers and apprentices who are younger, paid hourly, and busy with other priorities. Those groups defer at very different rates. Add seasonal hiring and turnover, and the average deferral rate for the non-highly-compensated group drops further.
+The familiar 30-to-90-day notice rule does not apply in exactly the same way to every safe harbor design. Traditional safe harbor plans that use matching contributions generally must provide eligible employees with an annual notice describing their rights and obligations. Qualified automatic contribution arrangements, commonly called QACAs, also have annual notice requirements because employees need information about automatic deferrals and how to change their elections. Matching QACAs generally require annual safe harbor notices. Non-elective QACAs are exempt from that safe harbor notice requirement, although separate automatic-enrollment notice requirements may apply.
 
-Here is a realistic scenario. A 25-person excavation and site-work company has two owners and a project manager who want to defer the maximum. Most of the crew defers 1% or nothing. The plan fails the ADP test, and the owners get a refund of excess contributions. For a calendar-year plan, that refund generally has to go out by March 15 to avoid a 10% employer excise tax. The owners then pay income tax on money they thought was sheltered, in a year when they have already filed an estimate based on the wrong number.
+The SECURE Act eliminated the annual safe harbor notice requirement for many plans that use nonelective safe harbor contributions. That change gives some employers additional flexibility, but it does not eliminate every participant communication that may apply. A plan may still have automatic-enrollment notices, summary plan descriptions or notices required by other plan features.
 
-A safe harbor design removes that outcome. If eligible payroll is $1.4 million, a 3% nonelective contribution costs $42,000. That is real cash. It is also deductible, it buys certainty, and it replaces a testing exercise that was failing anyway. Whether it makes sense depends on payroll, owner deferrals, turnover, and what else is competing for cash that year.
+This distinction matters. A business shouldn’t assume that every safe harbor plan has a December notice deadline, but it also shouldn’t assume that no notice is necessary simply because the employer makes a nonelective contribution. The plan document and current design must be reviewed before making that determination.
 
-That last part is where [construction accounting](/industries/construction) context matters. A safe harbor contribution competes with equipment purchases, bonding capacity, and the cash needed to carry receivables on jobs that have not been paid yet.
+## Use November as the working deadline
 
-## The dates that close before the holidays
+For plans that require the annual safe harbor notice, providing it 30 to 90 days before the beginning of the plan year is generally considered timely. With a calendar-year plan, the distribution window typically opens in early October and closes in early December.
 
-For a calendar-year plan, the November-versus-December problem comes from a handful of cutoffs. The table below shows the common ones. Your plan document and administrator control the final dates, and rules differ between plan types.
+Waiting until the final day is risky. The employer may need time to compare contribution formulas, approve a plan amendment, confirm eligibility data and review the notice prepared by the recordkeeper or third-party administrator. Employees also need to receive the notice through an approved delivery method.
 
-| Timing | What happens | Why it matters |
-|---|---|---|
-| Early October through about December 1 | Window for the annual safe harbor notice for the following plan year (30 to 90 days before the year starts), for plans using a match | Miss it and the plan may lose safe harbor status for the year, which brings testing back |
-| About December 1 | Generally the last day to amend a plan to a 3% nonelective safe harbor for the current year | After this date the fix is still possible, but it can cost more (see below) |
-| December 31 | Last day for employees to have deferrals withheld from paychecks in the year | Owners who want to hit their deferral maximum need payroll set correctly before the last pay date |
-| March 15 (calendar-year plan) | Refund deadline for excess contributions to avoid the 10% excise tax | This is the failure scenario, and it arrives after the year is closed |
-| Tax return due date, including extensions | Employer contributions must be made by this date to be deducted for the year | Gives room to fund, but only if the plan design was settled earlier |
+Payroll and benefits providers often set internal deadlines earlier than the legal deadline. Those service-provider cutoffs are not federal law, but missing one can make a January 1 change difficult or impossible to administer. Treating November as the decision month gives everyone time to complete the work without relying on a last-minute correction.
 
-Two details deserve extra attention.
+## Compare the contribution options
 
-First, the notice. Plans that use a match generally need to give eligible employees a written notice before the plan year begins. A nonelective safe harbor plan generally does not need the annual notice anymore, but a plan that wants to switch to it mid-stream still has amendment deadlines to meet. If you hired a crew of seasonal workers in October, they may be eligible and need the notice too.
+A business considering safe harbor status should evaluate more than whether the owner can contribute the maximum amount. The required employer contribution can represent a meaningful and recurring cost.
 
-Second, the late-adoption option. Rules allow an employer to adopt a nonelective safe harbor contribution after the 30-day-before-year-end mark, but at a higher level, generally 4% of pay instead of 3%, and with a later deadline for adopting it. On that $1.4 million payroll, the extra 1% is $14,000. Waiting until December or later can easily cost more than the work it takes to decide in November.
+One common design matches employee deferrals under a formula that satisfies the safe harbor rules. Another provides a nonelective contribution to eligible employees, including those who do not contribute from their own pay. A QACA combines automatic enrollment with prescribed contribution and vesting provisions.
 
-## What your year-end tax projection has to say about it
+The best fit depends on workforce participation, compensation levels, turnover, recruiting goals and cash flow. A matching formula may encourage employees to save, while a nonelective formula may provide more predictable testing relief and can benefit employees who are unable to defer. The projected cost should be calculated using current census and compensation data rather than a rough percentage of total payroll.
 
-This is the part most plan administrators cannot see. They know the plan. They do not know your job profitability, how much of the year's income is sitting in jobs that will close in January, or whether you are about to write a large check for a skid steer.
+## Review more than the safe harbor formula
 
-![Accountant and business owner reviewing year-end financial reports together](/content-assets/accountant-reviewing-financial-reports.jpg)
+A year-end plan review is also an opportunity to look at eligibility rules, entry dates, automatic enrollment, vesting, Roth features and the treatment of bonuses. For 2026, review required Roth treatment of catch-up contributions for participants whose prior-year wages from the plan sponsor exceeded $150,000.
 
-A good November conversation puts four numbers on the table:
+Remember also that safe harbor status and mandatory automatic enrollment are separate requirements. Confirm whether mandatory automatic enrollment under IRC §414A applies. If the business has added employees, acquired another company or changed payroll systems, plan administration may no longer match the written terms as closely as management assumes.
 
-1. **Projected taxable income for the year.** For contractors, that depends on how jobs are being recognized and how much work in progress is on the books. A WIP schedule that is current changes this number a lot.
-2. **Planned equipment purchases.** If you expect to take a large depreciation deduction, the retirement deduction may be worth less this year than it would be next year.
-3. **Owner deferral targets.** Are owners already on pace to hit their maximum through payroll, or does payroll need to be adjusted for the last pay periods?
-4. **Cash on hand and what is committed.** A 3% contribution on payroll is a known cost. Whether it fits comfortably after retainage, payables, and tax payments is a separate question.
+Pay particular attention to the plan’s definition of compensation. Bonuses, commissions, overtime and certain fringe benefits may be treated differently depending on the document. If payroll codes do not align with that definition, employee deferrals and employer contributions may be calculated incorrectly.
 
-Those answers drive plan design. Sometimes a 3% nonelective contribution is clearly right. Sometimes a match is cheaper because many employees will not defer anyway. Sometimes the answer is to hold off for a year and keep testing. The point is that the choice should come from your numbers, not from whichever deadline happens to be in front of you.
+Owners should also confirm who is responsible for each step. The recordkeeper, third-party administrator, payroll company and investment advisor may all support the plan, but the employer remains responsible for making sure required actions occur.
 
-## Prevailing wage and union work can change the math
+## Don’t assume you’ve missed every opportunity
 
-If your company bids public or prevailing-wage jobs, contributions to a retirement plan may count toward the required fringe benefit rate on those projects, depending on the plan and the job. That can offset part of the cost of a safe harbor contribution, because money you were already paying as cash wages in lieu of benefits may be redirected into the plan.
+If November is already well underway, your business may still have options. Current law allows an employer in certain circumstances to add a safe harbor nonelective feature after the plan year begins. Generally, a plan may be amended before the 30th day before the end of the plan year to provide a 3% nonelective contribution. This route generally is unavailable if the plan provided traditional or QACA safe harbor matching contributions at any time during that plan year. A later amendment may be available by the following-plan-year deadline if the plan provides at least 4% of applicable compensation for the plan year being converted and satisfies the other statutory conditions.
 
-Union employees are often covered by a separate collectively bargained plan and may be excluded from your 401(k). That affects who counts as eligible payroll, and so it affects the cost of a nonelective contribution. Both points are worth raising with your administrator, since the details depend on how the plan document is written.
+These rules can be useful, but they shouldn’t be treated as a do-it-yourself workaround. The timing, amendment language, employee eligibility and interaction with other plan provisions all need careful review. A late-year change can also create a substantial contribution obligation that wasn’t included in the budget.
 
-## Questions to settle in November
+## Put the financial impact in the budget
 
-You do not need to become a plan expert. You need a short list of answers, ideally before Thanksgiving:
+Before approving a change, estimate the employer contribution, administrative fees and payroll impact under several scenarios. Consider whether headcount or compensation is expected to increase and whether the business can meet the obligation during a slower-than-expected year.
 
-- Is the plan currently a safe harbor plan, and which type (nonelective, basic match, enhanced match, QACA)?
-- Has the notice gone out to every eligible employee, including recent hires and seasonal staff?
-- If the plan is failing testing, what would a switch cost compared with the projected refund and tax hit?
-- Do the plan's eligibility and entry dates reflect recent SECURE 2.0 changes, including the rules around long-term part-time employees?
-- Is payroll set so owner deferrals will reach the target by the last pay date of the year?
-- Is cash earmarked to fund the employer contribution by the return due date?
+Employer retirement contributions may generally be deductible, subject to applicable limits and timing rules, but a tax deduction does not eliminate the cash-flow requirement. The company should understand when contributions need to be deposited and how the cost will affect year-end and quarterly forecasts. Distinguish employer contribution deadlines from the prompt-remittance requirements for employee payroll deferrals.
 
-If any answer is "I'm not sure," that is useful information in itself. It is far easier to find out in the first week of November than in the last week of December.
+A safe harbor design should support the company’s broader compensation strategy. When the plan is communicated effectively, the employer contribution can help with recruiting and retention rather than being viewed solely as a compliance expense.
 
-## How we help contractors get this done
+## Make the decision before the deadline makes it for you
 
-Our role is the coordination that falls between the plan administrator, your payroll provider, and your tax return. The administrator knows the plan. Payroll knows the deductions. Someone needs to know whether the combination makes sense for your tax picture, and that is where our [managed advisory services](/services/managed-advisory-services) and year-round [CPA services](/services/cpa-services) come in. Because the work is automated where it can be, the time goes into the projection and the decision rather than into re-keying numbers.
+November gives business owners a useful window to move from a general intention to a workable retirement-plan decision. Start by confirming the current plan design and notice requirements. Then compare contribution formulas, estimate the financial impact and identify the service-provider deadlines that apply.
+
+Your accounting and retirement-plan advisors can help evaluate the cost, tax treatment and administrative implications of the available choices. With the right coordination, a safe harbor 401(k) can provide greater predictability for owners and a valuable benefit for employees, without adding a compliance scramble atop the already-demanding stack of December deliverables.
 
 ## Common Questions
 
