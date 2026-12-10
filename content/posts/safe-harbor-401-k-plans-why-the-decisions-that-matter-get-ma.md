@@ -16,6 +16,7 @@ secondary_keywords: ["safe harbor 401(k) notice requirements", "year-end 401(k) 
 canonical_url: https://korbeylague.flywheelsites.com/resources/safe-harbor-401-k-plans-why-the-decisions-that-matter-get-ma
 schema_markup: "BlogPosting"
 answer_block: "For a calendar-year plan, the safe harbor notice window generally opens in the fall and closes shortly before the new plan year, and some plan amendments must be adopted before year-end to take effect. Business owners can use November to review plan design, estimate costs with a year-end tax projection, and confirm exact dates and requirements with their plan administrator."
+faq_block: [{"question":"When is the safe harbor 401(k) notice due for a calendar-year plan?","answer":"Plans that use a match generally need to deliver the notice within a set window before the plan year begins. For a plan year starting January 1, that window typically opens in the fall and closes shortly before year-end. Some nonelective safe harbor plans may not need the annual notice, so confirm with your plan administrator."},{"question":"Can I switch to a safe harbor plan after the year is underway?","answer":"Often there are options, but timing matters. Rules allow certain nonelective safe harbor amendments during or after the plan year, and the required contribution and deadline can vary based on when the change is made. Making the decision in November generally gives you the most flexibility. Your plan professionals can confirm what applies."},{"question":"Is the employer contribution deductible?","answer":"Employer contributions may generally be deductible, subject to applicable limits and timing rules, including the business's tax return due date. The plan design needs to be settled on time, and the cash has to be available. A year-end tax projection helps show how a contribution may affect your return."}]
 ---
 *By Korbey Lague PLLP, the strategic financial partner for business owners in Massachusetts, New Hampshire and across New England. We provide Managed Advisory Services, Technology Services, Succession & Growth Advisory, and Tax and Accounting services.*
 
@@ -106,3 +107,15 @@ Generally yes. Employer contributions are deductible for the year when made by t
 ## Put the dates on your calendar this week
 
 If your plan year ends December 31, the best time to look at your safe harbor options is right now. [Contact our team](/contact) and we will walk through your payroll, your year-end tax projection, and your current plan design with you, then coordinate with your plan administrator before the notice and amendment windows close.
+
+<!-- block: faq-accordion -->
+## Frequently Asked Questions
+
+**Q: When is the safe harbor 401(k) notice due for a calendar-year plan?**
+A: Plans that use a match generally need to deliver the notice within a set window before the plan year begins. For a plan year starting January 1, that window typically opens in the fall and closes shortly before year-end. Some nonelective safe harbor plans may not need the annual notice, so confirm with your plan administrator.
+
+**Q: Can I switch to a safe harbor plan after the year is underway?**
+A: Often there are options, but timing matters. Rules allow certain nonelective safe harbor amendments during or after the plan year, and the required contribution and deadline can vary based on when the change is made. Making the decision in November generally gives you the most flexibility. Your plan professionals can confirm what applies.
+
+**Q: Is the employer contribution deductible?**
+A: Employer contributions may generally be deductible, subject to applicable limits and timing rules, including the business's tax return due date. The plan design needs to be settled on time, and the cash has to be available. A year-end tax projection helps show how a contribution may affect your return.
