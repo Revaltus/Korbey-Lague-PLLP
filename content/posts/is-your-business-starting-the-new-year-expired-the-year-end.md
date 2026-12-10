@@ -17,6 +17,9 @@ canonical_url: https://korbeylague.flywheelsites.com/resources/is-your-business-
 schema_markup: "FAQPage"
 answer_block: "A year-end business renewal checklist gathers your insurance policies, contracts and leases with automatic renewals, licenses and permits, and state annual reports into one spreadsheet, then puts the key dates on a shared calendar with an accountable person and a backup for each. Doing this in December, or at your fiscal year-end, lets you confirm what is due and schedule the next step before a lapse or missed filing becomes an urgent problem."
 ---
+
+*By Korbey Lague PLLP, the strategic financial partner for business owners in Massachusetts, New Hampshire and across New England. We provide Managed Advisory Services, Technology Services, Succession & Growth Advisory, and Tax and Accounting services.*
+
 First of all, let’s come clean: As accountants, we’re kinda nerdy about spreadsheets. They’re beautiful things. And here’s a great suggestion about how you, too, can know the joy of using one of these useful tools to organize yet another business problem, managing calendar-dependent actions for critical business actions.
 
 “Why not just use a calendar,” you may ask? While a calendar may spell out the “when’s,” a spreadsheet can tell a broader story, including the who’s, what’s, where’s, why’s and how’s. As a business owner, your calendar is doubtless already densely packed and not easily sorted to compile important, time-sensitive tasks, such as insurance policy renewals, lease notice windows, license expirations, and state filings. These deadlines often arrive separately, with different reminders and different people responsible for handling them. Best to wrangle them and get them in one place for management purposes. (And don’t worry, the calendar will come into play later.)
