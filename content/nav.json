@@ -1,64 +1,68 @@
 {
   "primary": [
     {
-      "url": "/contact",
-      "label": "Schedule a conversation with our team"
+      "label": "Resources",
+      "url": "/resources"
     },
     {
-      "url": "/privacy-policy",
-      "label": "Privacy policy"
+      "label": "Schedule a conversation with our team",
+      "url": "/contact"
     },
     {
-      "url": "/services/managed-advisory-services",
-      "label": "Managed Advisory Services"
+      "label": "Privacy policy",
+      "url": "/privacy-policy"
     },
     {
-      "url": "/services/succession-growth-advisory",
-      "label": "Succession and Growth Advisory"
+      "label": "Managed Advisory Services",
+      "url": "/services/managed-advisory-services"
     },
     {
-      "url": "/services/technology-services",
-      "label": "Technology Services"
+      "label": "Succession and Growth Advisory",
+      "url": "/services/succession-growth-advisory"
     },
     {
-      "url": "/services/cpa-services",
-      "label": "Core CPA Services"
+      "label": "Technology Services",
+      "url": "/services/technology-services"
     },
     {
-      "url": "/industries/construction",
-      "label": "Construction Accounting & Tax Services"
+      "label": "Core CPA Services",
+      "url": "/services/cpa-services"
     },
     {
-      "url": "/industries/hospitality",
-      "label": "Hospitality Accounting & CFO Services"
+      "label": "Construction Accounting & Tax Services",
+      "url": "/industries/construction"
     },
     {
-      "url": "/industries/manufacturing-distribution",
-      "label": "Manufacturing Accounting & CFO Services"
+      "label": "Hospitality Accounting & CFO Services",
+      "url": "/industries/hospitality"
     },
     {
-      "url": "/industries/non-profits",
-      "label": "Non-profit Accounting & CFO Services"
+      "label": "Manufacturing Accounting & CFO Services",
+      "url": "/industries/manufacturing-distribution"
     },
     {
-      "url": "/industries/physical-therapy-medical-practices",
-      "label": "Medical Practice Accounting & CFO Services"
+      "label": "Non-profit Accounting & CFO Services",
+      "url": "/industries/non-profits"
     },
     {
-      "url": "/industries/professional-services",
-      "label": "Professional Services Accounting & CFO"
+      "label": "Medical Practice Accounting & CFO Services",
+      "url": "/industries/physical-therapy-medical-practices"
     },
     {
-      "url": "/about-us/meet-the-team",
-      "label": "Meet Our Strategic CPA Team"
+      "label": "Professional Services Accounting & CFO",
+      "url": "/industries/professional-services"
     },
     {
-      "url": "/about-us/our-vision",
-      "label": "Our Values & Vision"
+      "label": "Meet Our Strategic CPA Team",
+      "url": "/about-us/meet-the-team"
     },
     {
-      "url": "/resources/insights",
-      "label": "Resources Gallery"
+      "label": "Our Values & Vision",
+      "url": "/about-us/our-vision"
+    },
+    {
+      "label": "Resources Gallery",
+      "url": "/resources/insights"
     }
   ],
   "cta": {
