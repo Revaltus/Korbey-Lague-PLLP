@@ -3,7 +3,7 @@ title: "The December Cleanup That Can Make Tax Season Smoother"
 slug: the-december-cleanup-that-keeps-your-tax-bill-and-your-prep
 date: 2026-12-10
 content_type: blog
-author: "Kelsey Korbey, CPA"
+author: "Korbey Lague PLLP"
 excerpt: "A December bookkeeping cleanup can give your tax preparer clearer records and cut down on follow-up questions. Reconcile accounts, separate personal expenses, and clear unclear transactions."
 image: contractor-reviewing-year-end-books-at-job-site-office.jpg
 image_alt: "Construction company owner reviewing year-end financial paperwork at a desk in a job site office"
@@ -35,7 +35,7 @@ Make a list of the accounts your business uses: checking and savings accounts, c
 
 In December, bring reconciliations up to date using the latest available statements. After year-end, complete the reconciliation through the last day of your tax year when the final statements or transaction records are available. Match recorded transactions to the statements, identify legitimate timing differences such as outstanding checks and deposits in transit, and investigate missing, duplicate, or incorrectly recorded entries. After accounting for those differences and correcting errors, the adjusted balances should agree.
 
-Loan accounts need attention, too. Compare the recorded balance with the lender’s statement, and make sure payments have been split correctly between principal, interest, and any fees. For an ordinary loan repayment, the principal portion reduces the loan balance rather than being recorded as an expense. Record interest and fees separately so your accountant can determine their proper accounting and tax treatment.
+Loan accounts need attention, too. Compare the recorded balance with the lender’s statement, and make sure payments have been split correctly between principal, interest, and any fees. For an ordinary loan repayment, the principal portion typically reduces the loan balance rather than being recorded as an expense. Record interest and fees separately so your accountant can determine their proper accounting and tax treatment, and confirm with your tax preparer how your loans should be handled.
 
 A reconciliation isn’t just checking whether the balance in your accounting software looks reasonable. It’s matching the recorded activity to the statement and resolving the differences.
 
