@@ -1,5 +1,5 @@
 ---
-title: "Year-End Payroll Checklist for Contractors: Fix Bonuses, Company Trucks, and W-2 Errors in November"
+title: "Bonuses, company cars, and W-2s: The November payroll checklist"
 slug: the-november-payroll-audit-fix-bonus-withholding-company-car
 date: 2026-12-10
 content_type: blog
