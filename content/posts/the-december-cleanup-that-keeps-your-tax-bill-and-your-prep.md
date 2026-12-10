@@ -92,6 +92,13 @@ It's also worth keeping in mind that a review of bank and credit card accounts i
 
 A clean set of books won’t guarantee a lower tax bill, and it can’t replace professional tax advice. It can, however, make tax preparation more orderly, cut down on back-and-forth, and give you a clearer picture of the business before you make decisions for the new year. If you’d like help identifying what needs attention, reach out to our team before tax season gets into full swing.
 
+<!-- block: cta-banner | variant: color-bg -->
+## Ready for a smoother tax season?
+
+Let's get your books in shape before the new year. Tell us where things stand, and our team will help you figure out what needs attention.
+
+[Book a year-end cleanup conversation](/contact)
+
 <!-- block: faq-accordion -->
 ## Frequently Asked Questions
 
