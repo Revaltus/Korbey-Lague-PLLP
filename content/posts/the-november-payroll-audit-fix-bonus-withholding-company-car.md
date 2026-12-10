@@ -17,6 +17,9 @@ canonical_url: https://korbeylague.flywheelsites.com/resources/the-november-payr
 schema_markup: "BlogPosting"
 answer_block: "A November payroll checklist should confirm your payroll provider's year-end deadline, how bonuses are withheld, whether personal use of company vehicles and other taxable fringe benefits has been added to wages, how S corporation owner health insurance is reported, and whether employee names, Social Security numbers, and payroll totals are accurate. Catching these items before the final payroll run helps avoid corrected W-2s and amended payroll returns."
 ---
+
+*By Korbey Lague PLLP, the strategic financial partner for business owners in Massachusetts, New Hampshire and across New England. We provide Managed Advisory Services, Technology Services, Succession & Growth Advisory, and Tax and Accounting services.*
+
 You may or may not get December snow in your part of the country, but in every locale, December is when snowballing payroll problems can come crashing down on businesses. They can begin forming months earlier when a bonus is promised, a company vehicle is used for personal errands, or an owner pays an insurance premium without informing the right people.
 
 The problems loom large when the payroll administrators ask for year-end information on a tight timeline. Owners and employees may be unavailable, records may be incomplete and the final payroll run may already be scheduled.
