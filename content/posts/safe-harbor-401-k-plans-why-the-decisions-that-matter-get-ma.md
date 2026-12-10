@@ -90,20 +90,6 @@ November gives business owners a useful window to move from a general intention 
 
 Your accounting and retirement-plan advisors can help evaluate the cost, tax treatment and administrative implications of the available choices. With the right coordination, a safe harbor 401(k) can provide greater predictability for owners and a valuable benefit for employees, without adding a compliance scramble atop the already-demanding stack of December deliverables.
 
-## Common Questions
-
-**When is the safe harbor 401(k) notice due for a calendar-year plan?**
-
-Plans that use a match generally need to deliver the notice between 30 and 90 days before the plan year begins. For a plan year starting January 1, that is roughly early October through the first days of December. Nonelective safe harbor plans generally no longer need the annual notice, but confirm with your administrator.
-
-**Can I switch to a safe harbor plan after the year is almost over?**
-
-Often yes, but it can cost more. Rules generally allow a plan to adopt a 3% nonelective safe harbor up to 30 days before year-end, and a 4% nonelective contribution after that, with a later deadline. On $1.4 million of eligible payroll, that extra 1% is $14,000, so the November decision is cheaper.
-
-**Is the employer contribution deductible?**
-
-Generally yes. Employer contributions are deductible for the year when made by the business's tax return due date, including extensions. The plan design, however, needs to be settled on time, and the cash has to be available. A projection tells you how large the deduction is worth.
-
 ## Put the dates on your calendar this week
 
 If your plan year ends December 31, the best time to look at your safe harbor options is right now. [Contact our team](/contact) and we will walk through your payroll, your year-end tax projection, and your current plan design with you, then coordinate with your plan administrator before the notice and amendment windows close.
