@@ -62,7 +62,7 @@ The best fit depends on workforce participation, compensation levels, turnover, 
 
 Contractors face a few wrinkles that make the contribution decision trickier. Seasonal cash flow, crews that grow and shrink with the job pipeline, and high turnover all affect which formula fits. A nonelective contribution is a fixed cost for every eligible employee, so it needs to hold up through a slow winter. A match costs less when fewer crew members defer.
 
-As a CPA for construction companies, we look at the plan alongside job profitability, equipment purchases and cash flow timing, so the contribution fits the way your business actually earns. Manufacturers, medical and physical therapy practices, and hospitality businesses deal with similar seasonality and workforce swings, and the same approach applies.
+As a [CPA for construction companies](/industries/construction/), we look at the plan alongside job profitability, equipment purchases and cash flow timing, so the contribution fits the way your business actually earns. [Manufacturers](/industries/manufacturing-distribution/), [medical and physical therapy practices](/industries/physical-therapy-medical-practices/), and [hospitality businesses](/industries/hospitality/) deal with similar seasonality and workforce swings, and the same approach applies.
 
 ## Review more than the safe harbor formula
 
