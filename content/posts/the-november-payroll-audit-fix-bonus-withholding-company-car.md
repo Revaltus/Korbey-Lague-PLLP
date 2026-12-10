@@ -62,6 +62,8 @@ This reporting is important because it helps support the shareholder’s potenti
 
 Gather the full-year premium amount in November, then update it for any final December payment before the payroll cutoff. Include premiums paid directly by the corporation and qualifying amounts paid by the shareholder and reimbursed by the corporation. Coordinate with your trusted tax advisor when ownership, family attribution or the insurance arrangement makes the treatment unclear.
 
+This is where our Core CPA Services come in. Our team handles tax planning and preparation for business owners, so we can line up the W-2 reporting with the owner's return and catch mismatches before they turn into corrections.
+
 ## Identify other taxable fringe benefits
 
 Company cars are only one example. Group-term life insurance above the tax-free limit, certain moving-expense reimbursements, non-qualified achievement awards (those that do not satisfy the exclusion requirements or exceed the applicable exclusion limits), taxable educational assistance and other employer-provided benefits may also need to be included in wages.
