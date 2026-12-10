@@ -1,5 +1,5 @@
 ---
-title: "Safe Harbor 401(k) Deadlines for Contractors: Decide in November, Not December"
+title: "Safe harbor, safe timing: Why your 401(k) decisions happen in November"
 slug: safe-harbor-401-k-plans-why-the-decisions-that-matter-get-ma
 date: 2026-12-10
 content_type: blog
