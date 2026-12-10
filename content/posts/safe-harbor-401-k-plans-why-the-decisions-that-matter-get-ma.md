@@ -48,8 +48,6 @@ This distinction matters. A business shouldn’t assume that every safe harbor p
 
 For plans that require the annual safe harbor notice, providing it within the required window before the plan year begins is generally considered timely. With a calendar-year plan, that window typically opens in the fall and closes shortly before year-end.
 
-Leaving it to the final day can squeeze the schedule. The employer may need time to compare contribution formulas, approve a plan amendment, confirm eligibility data and review the notice prepared by the recordkeeper or third-party administrator. Employees also need to receive the notice through an approved delivery method.
-
 Payroll and benefits providers often set internal deadlines earlier than the legal deadline. Those service-provider cutoffs are not federal law, but missing one can make a January 1 change difficult or impossible to administer. Treating November as the decision month gives everyone time to complete the work without relying on a last-minute correction.
 
 ## Compare the contribution options
@@ -72,13 +70,9 @@ A year-end plan review is also an opportunity to look at eligibility rules, entr
 
 Remember also that safe harbor status and mandatory automatic enrollment are separate requirements. Confirm whether mandatory automatic enrollment under IRC §414A applies. If the business has added employees, acquired another company or changed payroll systems, plan administration may have drifted from the written terms, which is common and fixable.
 
-Pay particular attention to the plan’s definition of compensation. Bonuses, commissions, overtime and certain fringe benefits may be treated differently depending on the document. If payroll codes do not align with that definition, employee deferrals and employer contributions may be calculated incorrectly.
-
-Owners should also confirm who is responsible for each step. The recordkeeper, third-party administrator, payroll company and investment advisor may all support the plan, but the employer remains responsible for making sure required actions occur.
-
 ## Options may remain if the year is already underway
 
-If November is already well underway, your business may still have options. Current law allows an employer in certain circumstances to add a safe harbor nonelective feature after the plan year begins, and the required contribution and amendment deadline can differ depending on when the change is made. Plans that provided matching safe harbor contributions during the year may not be eligible for this route.
+If November is already well underway, your business may still have options. Depending on your plan and circumstances, the rules may allow an employer to add a safe harbor nonelective feature after the plan year begins, and the required contribution and amendment deadline can differ depending on when the change is made. Plans that provided matching safe harbor contributions during the year may not be eligible for this route.
 
 These rules can be useful, and they work best with guidance from your plan professionals. The timing, amendment language, employee eligibility and interaction with other plan provisions all deserve careful review. A late-year change can also add a contribution obligation, so it helps to build it into the budget early.
 
@@ -87,8 +81,6 @@ These rules can be useful, and they work best with guidance from your plan profe
 Before approving a change, estimate the employer contribution, administrative fees and payroll impact under several scenarios. Consider whether headcount or compensation is expected to increase and whether the business can meet the obligation during a slower-than-expected year.
 
 Employer retirement contributions may generally be deductible, subject to applicable limits and timing rules, but a tax deduction does not eliminate the cash-flow requirement. The company should understand when contributions need to be deposited and how the cost will affect year-end and quarterly forecasts. Distinguish employer contribution deadlines from the prompt-remittance requirements for employee payroll deferrals.
-
-A safe harbor design should support the company’s broader compensation strategy. When the plan is communicated effectively, the employer contribution can help with recruiting and retention rather than being viewed solely as a compliance expense.
 
 ## Make the decision before the deadline makes it for you
 
