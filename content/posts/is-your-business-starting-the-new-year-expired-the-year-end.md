@@ -3,7 +3,7 @@ title: "Don’t let your business start the new year expired"
 slug: is-your-business-starting-the-new-year-expired-the-year-end
 date: 2026-12-10
 content_type: blog
-author: "Kelsey Korbey, CPA"
+author: "Korbey Lague PLLP"
 excerpt: "Insurance policies, auto-renewing contracts, licenses, and state filings all run on their own clocks. Here is how to gather them into one spreadsheet and calendar in December so your business starts January in good standing."
 image: contractor-reviewing-permits-job-site-office.jpg
 image_alt: "Contractor reviewing permits and paperwork at a construction job site"
@@ -22,7 +22,7 @@ answer_block: "A year-end business renewal checklist gathers your insurance poli
 
 First of all, let’s come clean: As accountants, we’re kinda nerdy about spreadsheets. They’re beautiful things. And here’s a great suggestion about how you, too, can know the joy of using one of these useful tools to organize yet another business problem, managing calendar-dependent actions for critical business actions.
 
-“Why not just use a calendar,” you may ask? While a calendar may spell out the “when’s,” a spreadsheet can tell a broader story, including the who’s, what’s, where’s, why’s and how’s. As a business owner, your calendar is doubtless already densely packed and not easily sorted to compile important, time-sensitive tasks, such as insurance policy renewals, lease notice windows, license expirations, and state filings. These deadlines often arrive separately, with different reminders and different people responsible for handling them. Best to wrangle them and get them in one place for management purposes. (And don’t worry, the calendar will come into play later.)
+“Isn’t a calendar enough?” It’s a fair question. While a calendar may spell out the “when’s,” a spreadsheet can tell a broader story, including the who’s, what’s, where’s, why’s and how’s. As a business owner, your calendar is doubtless already densely packed and not easily sorted to compile important, time-sensitive tasks, such as insurance policy renewals, lease notice windows, license expirations, and state filings. These deadlines often arrive separately, with different reminders and different people responsible for handling them. It helps to bring them together in one place for management purposes. (The calendar will come into play later.)
 
 December (or another consistent annual checkpoint, such as your fiscal year-end) is an opportune time to review these obligations and gather them into a single, organized place. You may not need to renew everything before January, but you can confirm what’s due, decide what needs review, and schedule the next step before the holidays and year-end rush take over.
 
@@ -62,7 +62,7 @@ For a lease or contract with significant financial or legal consequences, consid
 
 Business licenses and permits can come from a wide array of state, county, city, or federal agencies. Requirements depend on geographic location, structure, and activities. A local permit that matters to one business may be irrelevant to another, and one business may need to track several agencies. The Small Business Administration advises businesses to check the requirements with the relevant state and local offices because they vary by location and business activity. This is especially important for companies that do business in multiple jurisdictions.
 
-Compile a big, beautiful spreadsheet with every license, permit, registration, or professional certification essential to your business. Record the issuing agency, expiration or renewal date, fee, required documents, and where the renewal is submitted. Use the agency’s official website or contact the issuing office to confirm the current process and deadline. Don’t assume that paying a fee is the only requirement. Some renewals may involve updated information, proof of insurance, inspections, continuing education, or other documentation. Assign someone to gather those materials well before the filing date.
+Compile a big, beautiful spreadsheet with every license, permit, registration, or professional certification essential to your business. Record the issuing agency, expiration or renewal date, fee, required documents, and where the renewal is submitted. Use the agency’s official website or contact the issuing office to confirm the current process and deadline. Paying a fee is not always the only requirement. Some renewals may involve updated information, proof of insurance, inspections, continuing education, or other documentation. Assign someone to gather those materials well before the filing date.
 
 ## Schedule annual state reports and other periodic filings
 
@@ -74,13 +74,13 @@ Confirm which reports apply, where they must be filed, what information needs up
 
 Once you’ve checked policies, contracts, licenses, filings, and other time-sensitive obligations and wrangled them into a master spreadsheet, put the key dates in one shared calendar or compliance tracker. Consider even subdividing tasks or milestones and assigning reminders and due dates for each.
 
-Include the accountable person, a backup person, links to relevant documents and agencies, and advance reminders. This is also a good opportunity to review who receives external notices. If renewal emails go to a former employee or a zombie inbox no one checks, update the contact information now.
+Include the accountable person, a backup person, links to relevant documents and agencies, and advance reminders. This is also a good opportunity to review who receives external notices. If renewal emails go to a former employee or an inbox that is no longer monitored, update the contact information now.
 
 After a renewal or filing is complete, save the confirmation, updated documents, receipts, and other supporting records and organize them in your secure document stores.
 
 ## Use December to prevent a January scramble
 
-You may discover that some time-sensitive items deserve more careful review or even complete restructuring. The point is to know what’s coming and give the business time to respond. A December review can help prevent lapsed coverage, delinquent renewals, or missed filings, all things that could create urgent problems.
+You may discover that some time-sensitive items deserve more careful review or even complete restructuring. The point is to know what’s coming and give the business time to respond. A December review can help reduce the chance of lapsed coverage, delinquent renewals, or missed filings, all things that could create urgent problems.
 
 If you’d like help organizing your year-end records and planning for upcoming business obligations, contact our firm. We can help you identify the financial and administrative items to put on your calendar, and spreadsheets!
 
