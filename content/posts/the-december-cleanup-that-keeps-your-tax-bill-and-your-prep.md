@@ -4,131 +4,89 @@ slug: the-december-cleanup-that-keeps-your-tax-bill-and-your-prep
 date: 2026-12-10
 content_type: blog
 author: "Kelsey Korbey, CPA"
-excerpt: "A practical year-end tax cleanup checklist for Massachusetts and New Hampshire contractors: reconcile accounts, collect W-9s, time equipment purchases, and check WIP before December 31."
+excerpt: "A December bookkeeping cleanup can give your tax preparer clearer records and cut down on costly follow-up questions. Reconcile accounts, separate personal expenses, and clear unclear transactions."
 image: contractor-reviewing-year-end-books-at-job-site-office.jpg
 image_alt: "Construction company owner reviewing year-end financial paperwork at a desk in a job site office"
 tags: ["Year-End Tax Planning", "Construction", "Bookkeeping", "Tax Preparation"]
 categories: [c-cf23ee, c-3af6ab]
-meta_title: "Year-End Tax Cleanup Checklist for Construction Companies"
-meta_description: "A December bookkeeping cleanup checklist for MA and NH contractors: reconcile accounts, collect W-9s, time equipment buys, and cut your tax bill and prep fees."
+meta_title: "December Bookkeeping Cleanup to Cut Tax Prep Costs"
+meta_description: "A December bookkeeping cleanup for business owners: reconcile every account, separate personal expenses, clear uncategorized items, and reduce tax prep follow-up."
 target_keyword: "year-end tax cleanup checklist"
-secondary_keywords: ["December bookkeeping cleanup", "year-end tax planning", "reduce tax preparation fees", "tax season preparation checklist", "year-end tax cleanup checklist for Construction"]
+secondary_keywords: ["December bookkeeping cleanup", "year-end tax planning", "reduce tax preparation fees", "reconcile business accounts", "separate personal and business expenses"]
 canonical_url: https://korbeylague.flywheelsites.com/resources/the-december-cleanup-that-keeps-your-tax-bill-and-your-prep
 schema_markup: "BlogPosting"
-answer_block: "A year-end tax cleanup for contractors means reconciling every bank, card, and loan account, clearing uncategorized transactions, collecting W-9s for 1099 reporting, updating WIP and retainage, and placing planned equipment in service by December 31. Clean books lower your preparer's billable hours and give you time to act on estimated payments and retirement contributions before the year closes."
+answer_block: "A December bookkeeping cleanup means reconciling every bank, credit card, and loan account, separating personal expenses from business ones, clearing uncategorized transactions, and gathering supporting documents. Clearer records mean fewer follow-up questions from your tax preparer and less billable time spent on preventable cleanup."
 ---
-Most contractors hit January with a profit number nobody trusts. The bank balance says one thing, the job reports say another, and the preparer asks for twelve months of cleanup before they can even start. That cleanup is billed by the hour. It also pushes you into filing season with no time left to act on anything that would have lowered the tax bill.
+Here it is, the tax preparer’s eternal question; maybe not as old as the Sphinx’s riddle, but often every bit as challenging to answer: “What was this expense for?”
 
-December is your last window to fix both problems. Tax moves that count for this year have to happen by December 31, and the winter slowdown in Massachusetts and New Hampshire usually gives crews and office staff a few spare hours to get the books in order. Here is the year-end tax cleanup checklist we would hand a contractor across the table.
+If the answer is buried in an old email or no one remembers, the time spent on detective work to solve the mystery can add to the work (and cost) of preparing your return.
 
-## Why messy books cost you twice
+A little bookkeeping cleanup in December can be time well spent. Reconciling accounts, separating personal expenses, and correcting unclear transactions will give your tax preparer clearer, more complete records to work from. That can reduce follow-up questions and help you avoid paying for a pile of preventable cleanup work during the process of preparing your returns.
 
-Untidy books cost you in two places. The first is the preparer's invoice. When a preparer has to reconcile accounts, sort uncategorized transactions, and chase down missing documents, that time is billable. Picture a 12-person excavation company where the return takes 6 hours when the books are clean and 20 when they are not. At a $200 hourly rate, that is a $2,800 difference, and none of it finds a single deduction. (That is a hypothetical, but the pattern is real.)
+We’ve compiled some pro tips from our team on how to approach your financial housekeeping in the weeks leading up to the end of the tax year. These tips assume your business uses a calendar tax year. If it uses a fiscal year, apply the same process around that year-end.
 
-The second cost is the tax bill itself. Books that are not current make it hard to see where you stand in December, and that is when you still have options: equipment purchases, retirement contributions, estimated payments, bonus timing. By March, those choices are already made, whether you made them on purpose or not.
+## Start with every account
 
-The firm's [construction accounting work](/industries/construction) is built around that gap: job-level numbers you can trust, so tax decisions come from real data rather than a guess in April.
+Make a list of the accounts your business uses: checking and savings accounts, credit cards, lines of credit, term loans, and other debt. Include accounts that had little activity, as well as those used regularly.
 
-## Reconcile every bank, card, and loan account
+In December, bring reconciliations up to date using the latest available statements. After year-end, complete the reconciliation through the last day of your tax year when the final statements or transaction records are available. Match recorded transactions to the statements, identify legitimate timing differences such as outstanding checks and deposits in transit, and investigate missing, duplicate, or incorrectly recorded entries. After accounting for those differences and correcting errors, the adjusted balances should agree.
 
-Start here, because everything else depends on it. Reconcile each business checking account, credit card, and loan through the end of November, then plan to close out December the first week of January.
+Loan accounts need attention, too. Compare the recorded balance with the lender’s statement, and make sure payments have been split correctly between principal, interest, and any fees. For an ordinary loan repayment, the principal portion reduces the loan balance rather than being recorded as an expense. Record interest and fees separately so your accountant can determine their proper accounting and tax treatment.
 
-Contractors tend to have more accounts than they remember. There is the main operating account, a payroll account, a card for the foreman's fuel and supplies, a second card someone opened for a supplier, and equipment loans from the dealer. Each one needs to tie to a statement. Pay particular attention to:
+A reconciliation isn’t just checking whether the balance in your accounting software looks reasonable. It’s matching the recorded activity to the statement and resolving the differences.
 
-- Equipment and truck loans, where the payment needs to be split between principal and interest. Only the interest is an expense.
-- Owner draws and personal charges that landed on a business card.
-- Deposits that sit in undeposited funds or a clearing account for months.
-- Checks written in December that have not cleared yet.
+## Look closely at credit cards
 
-If your bookkeeping runs on cloud software, bank feeds and automation rules can do most of the matching. The point of automation is to take the grunt work off a person's plate so the review can be about decisions rather than data entry.
+Credit card activity can be easy to overlook, especially when employees have cards, subscriptions renew automatically, or the business uses more than one card. Review each statement and confirm that purchases are recorded in the correct account and assigned to the right category.
 
-## Clear the uncategorized pile and tie it to jobs
+Pay attention to transactions that are easy to misread:
 
-Every set of books has a parking lot, usually called Ask My Accountant or Uncategorized Expense. Empty it. Ten thousand dollars sitting in there is ten thousand dollars your preparer has to research, and anything they cannot support may be treated as non-deductible.
+- Balance transfers
+- Refunds, annual fees
+- Charges that cover both personal and business use
 
-For contractors, categorizing is only half the job. The other half is assigning costs to the right job. Materials, subcontractor payments, rentals, fuel, and direct labor all belong to a job cost code, because that is how you learn which projects actually made money. Overhead stays in overhead. When a $6,400 lumber invoice is coded to the wrong job, one project looks great and another looks like a loser, and neither is true.
+If employees or owners use a card for business purchases, collect receipts and a brief explanation for charges that aren’t self-explanatory. A vendor name on a statement may show where money went, but not what the business bought or why.
 
-A quick test: pull a job profitability report for your three biggest jobs this year. If the margins surprise you in a bad way, check coding before you check pricing.
+## Separate personal expenses from business expenses
 
-## Collect W-9s and 1099 data before January 31
+Despite every good effort to avoid co-mingling expenses, personal charges can occasionally end up in a business account. Maybe a cardholder inadvertently used a business card for personal use. Perhaps a business account was used to pay a bill that included both personal and business use. Whatever the case, it’s important to get it sorted out.
 
-Subcontractors are the most common source of January scrambling. Forms 1099-NEC are due to the recipient and the IRS by January 31, and you cannot file them accurately without a legal name, address, and taxpayer ID for each sub.
+Identify personal transactions and mark them clearly in the books. Don’t leave them in an expense category just because they were paid from a business account. Personal expenses generally aren’t deductible as business expenses, and the right way to record an owner’s personal charge depends on the business’s structure and circumstances. The IRS says records should support reported income and expenses and should not include personal expenses as business expenses.
 
-Go through your vendor list and pull everyone you paid for services during the year. Check each one for:
+If you’re unsure how to classify a transaction, flag it for your tax preparer rather than picking a category at random. For mixed-use costs, such as a vehicle, phone, or internet bill, keep the information needed to distinguish the business portion from personal use. Good record keeping will save you headaches in the long run.
 
-- A signed W-9 on file.
-- Whether they are an individual, sole proprietor, or LLC, since corporations are generally exempt from 1099 reporting but your records should say why.
-- Total payments for the year, matched to your books, not a stack of invoices.
-- A current certificate of insurance and, where your contracts require it, lien waivers.
+## Clear out uncategorized transactions
 
-The insurance certificates are not a tax item, but December is when they expire, and a sub working on an expired policy can become your problem. Our post on [year-end renewals](/resources/is-your-business-starting-the-new-year-expired-the-year-end) covers how to track those in one calendar.
+Open your accounting system’s uncategorized, “ask my accountant,” or suspense accounts. Review transactions coded to broad categories such as “miscellaneous” or “other,” too. A few may be legitimate, but a long list makes it harder to understand what the business actually spent.
 
-If a sub will not hand over a W-9, do not wait for them to come around. Ask the firm about backup withholding rules before you cut the next check.
+For each unclear item, look for a receipt, invoice, purchase order, email confirmation, or note from the person who made the purchase. Add a short description to the transaction so someone reviewing it later can understand it without grasping at straws. Then check that similar transactions are treated consistently. For example, if software subscriptions are usually recorded in one account, a new subscription shouldn’t be left in a generic category simply because its vendor name is unfamiliar.
 
-## Time equipment purchases by when they are in service
+Not every purchase has an obvious tax answer. Equipment, large repairs, improvements, inventory, and costs tied to a loan may need special treatment. The cleanup step is to make the records accurate and provide context, not to decide every tax question without advice.
 
-The truck, excavator, or skid steer you have been eyeing may be worth buying before year-end. Depreciation rules, including Section 179 expensing and bonus depreciation, can let you deduct much of the cost in the year you start using the equipment. The key detail is that the equipment generally has to be placed in service by December 31, not just ordered or paid for.
+## Gather the documents that explain the numbers
 
-![Excavator parked on a construction site, representing equipment placed in service before year-end](/content-assets/excavator-parked-on-construction-site-winter.jpg)
+The books show what the business recorded. Supporting documents help show what actually happened. Save or organize receipts, invoices, loan statements, credit card statements, and other records that support income and expenses. The IRS identifies statements, invoices, receipts, and other documents as support for entries in business records and tax returns.
 
-A machine sitting on a dealer's lot with a delivery date of January 8 does not count for this year. Neither does a deposit alone.
+A useful approach is to organize records by year and type, with clear filenames or folders. If a transaction needs explanation, attach a note or keep the related correspondence with the supporting document. This doesn’t require an elaborate filing system, just one your business can use consistently.
 
-That said, a deduction is not a reason to buy. Spending $80,000 to save a fraction of that in tax still leaves you $80,000 lighter on cash going into a slow season. Run the numbers on cash flow first, including the loan payment, and then look at the tax benefit. This is the kind of modeling the firm does in December, so the purchase fits your cash flow as well as your return.
+## Leave a short list of questions for your tax preparer
 
-## Review work in progress, retainage, and change orders
+Some items may remain uncertain after your review. Rather than delaying the entire cleanup, make a concise list. It might include items such as these:
 
-This is the construction-specific step that generic year-end checklists skip. Revenue and cost recognition on long jobs can swing your taxable income, and the numbers need to be right before December 31.
+- Large equipment purchases
+- Personal charges paid from business accounts
+- Loan balances that don’t match
+- Transactions without a clear business purpose
 
-Check these items:
+Include the amount, date, account, and what you’ve already checked. That gives your preparer a useful starting point and helps distinguish a real accounting question from a missing receipt or an easily corrected entry.
 
-1. **Work in progress schedule.** Is it updated with costs to date, estimated costs to complete, and billings to date for each open job? Overbillings and underbillings should be calculated, not eyeballed.
-2. **Retainage.** Do your receivables show retainage separately, and do you know which jobs have retainage due soon?
-3. **Approved and pending change orders.** Work you did in November under a verbal change order but never billed is revenue you may be missing, or a collection problem waiting to happen.
-4. **Jobs that closed this year.** Confirm final costs are in and nothing is still coded to open.
-5. **Bad debts.** If a customer has clearly stopped paying, document your collection efforts now.
+## Make it a December habit
 
-The method your business uses to report income on long-term contracts affects when you pay tax, so changes to it are worth discussing before year-end rather than after.
+Ideally, reconcile accounts throughout the year; use December to catch up and identify unresolved issues before the final year-end close. Set aside time before year’s end to review every account, sort out personal spending, clear up miscategorized items, and gather supporting documents. If the books are behind, start with the most active accounts and the largest or least clear transactions, then work through the rest.
 
-## Check estimated payments and retirement contributions
+Importantly, remember that a review of bank and credit card accounts isn’t the whole year-end story. Under accrual accounting, income and expenses can belong to a period even when cash hasn’t yet moved. Depending on your accounting method, your preparer may also need information about unpaid customer invoices, unpaid bills, inventory, and other year-end adjustments.
 
-Before December ends, compare your year-to-date profit to what you have paid in estimates. Owners of S corporations, partnerships, and sole proprietorships often pay on last year's numbers, which gets awkward after a strong year. The final federal estimated payment for a calendar-year taxpayer is due January 15, but knowing the amount in December leaves time to adjust withholding, payroll, or distributions as needed.
-
-Retirement contributions deserve the same look. Some plan decisions, particularly [safe harbor 401(k) timing](/resources/safe-harbor-401-k-plans-why-the-decisions-that-matter-get-ma), have to be made well before December 31. Others, like certain SEP contributions, can be made up to the filing deadline. Know which type you have before you assume you have until April.
-
-If you pay yourself or your crew year-end bonuses, the [November payroll checklist](/resources/the-november-payroll-audit-fix-bonus-withholding-company-car) covers withholding, company vehicle reporting, and S corporation health insurance, which are easy to get wrong and expensive to amend.
-
-## Document what you plan to deduct
-
-A deduction you cannot support is not worth much if you are audited. The IRS has [guidance on recordkeeping for small businesses](https://www.irs.gov/businesses/small-businesses-self-employed/recordkeeping), and the short version is that you need records showing the amount, the business purpose, and the date.
-
-For contractors, the usual weak spots are:
-
-- **Vehicle use.** A mileage log or usage record for trucks and vans, kept as you go. Reconstructing it in March rarely holds up.
-- **Tools and small equipment.** Photos or invoices for purchases paid in cash or on a personal card.
-- **Home office or shop space.** Square footage and use documented, if you claim it.
-- **Per diem and travel for out-of-town jobs.** Dates, locations, and job names.
-
-Snap photos of paper receipts and attach them to the transaction in your accounting system. It takes 30 seconds each and saves a long conversation later.
-
-## The December checklist at a glance
-
-| Task | Why it matters | Target date |
-|---|---|---|
-| Reconcile bank, card, and loan accounts | Gives your preparer a starting point they can trust | Through November by Dec 15 |
-| Clear uncategorized transactions | Reduces research time and billable hours | Dec 20 |
-| Check job cost coding on your largest jobs | Accurate margins and WIP | Dec 20 |
-| Collect W-9s and confirm 1099 totals | Avoids penalties and a January rush | Dec 31 |
-| Place planned equipment in service | Must happen in the tax year to be deductible | Dec 31 |
-| Update WIP, retainage, and change orders | Drives income recognition on open jobs | Dec 31 |
-| Compare profit to estimated payments | Prevents underpayment surprises | Dec 31 |
-| Confirm retirement plan deadlines | Some close well before year-end | Check now |
-| Back up receipts and mileage logs | Supports every deduction | Ongoing |
-
-## Make December the start of a year-round habit
-
-A once-a-year cleanup works, but it is the hard way to run a construction company. Monthly closes, job cost reviews, and a rolling cash forecast mean December is a quick check rather than a rescue. That is what the firm's [CPA services](/services/cpa-services) and year-round support are built to do, with automation handling routine entries so the team's time goes toward catching problems while there is still time to act.
-
-A useful goal: a monthly close in five business days. If your books reliably close by the fifth, year-end gets very quiet.
+A clean set of books won’t guarantee a lower tax bill, and it can’t replace professional tax advice. It can, however, make tax preparation more orderly, reduce avoidable workflow friction, and give you a clearer picture of the business before you make decisions for the new year. If you’d like help identifying what needs attention, reach out to our team before tax season gets into full swing.
 
 ## Common Questions
 
@@ -147,7 +105,3 @@ You should have one for every subcontractor or vendor you pay for services, whet
 **Can I buy equipment in December and deduct it this year?**
 
 Often yes, but the equipment generally must be placed in service by December 31, not just ordered. Weigh the cash impact too: a deduction reduces your tax, but you still spend the money. The firm can model both sides before you sign the purchase order.
-
-## Get your books ready before the calendar flips
-
-If you want a second set of eyes on your numbers before December 31, [schedule a conversation with the team](/contact). We will look at your books, your open jobs, and your planned equipment purchases, and tell you what is worth doing this month and what can wait.
