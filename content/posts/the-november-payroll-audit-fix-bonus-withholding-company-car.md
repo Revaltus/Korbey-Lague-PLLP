@@ -4,18 +4,18 @@ slug: the-november-payroll-audit-fix-bonus-withholding-company-car
 date: 2026-12-10
 content_type: blog
 author: "Kelsey Korbey, CPA"
-excerpt: "A short November payroll audit can prevent most January W-2 corrections. Here is what construction companies should check on bonus withholding, company truck reporting, and employee data."
+excerpt: "A short November payroll checkup can prevent most January W-2 corrections. Here is what to check on bonus withholding, company vehicle reporting, fringe benefits, and employee data."
 image: contractor-reviewing-payroll-paperwork-office.jpg
 image_alt: "A construction company owner reviewing payroll paperwork at a desk with a hard hat nearby"
 tags: ["Payroll", "Construction", "Year-End Tax Planning", "W-2"]
 categories: [c-cf23ee]
-meta_title: "Year-End Payroll Checklist for Construction Companies"
-meta_description: "Use this year-end payroll checklist for MA and NH construction companies to fix bonus withholding, company truck reporting, and W-2 errors before Dec. 31."
+meta_title: "Bonuses, Company Cars, and W-2s: November Payroll Checklist"
+meta_description: "Use this November payroll checklist to sort out bonus withholding, company vehicle reporting, S corporation health insurance, and W-2 data before year-end."
 target_keyword: "year-end payroll checklist"
-secondary_keywords: ["bonus withholding rules", "company car taxable fringe benefit", "W-2 preparation checklist", "supplemental wage withholding", "year-end payroll checklist for Construction"]
+secondary_keywords: ["bonus withholding rules", "company car taxable fringe benefit", "W-2 preparation checklist", "supplemental wage withholding", "S corporation shareholder health insurance W-2"]
 canonical_url: https://korbeylague.flywheelsites.com/resources/the-november-payroll-audit-fix-bonus-withholding-company-car
 schema_markup: "BlogPosting"
-answer_block: "A year-end payroll checklist for construction companies should cover three things in November: how bonuses are withheld (flat 22% or aggregate), whether personal use of company trucks has been added to W-2 wages, and whether employee names, SSNs, and box totals are accurate. Fixing these before December 31 usually means a simple payroll adjustment instead of a W-2c and Form 941-X in the new year."
+answer_block: "A November payroll checklist should confirm your payroll provider's year-end deadline, how bonuses are withheld, whether personal use of company vehicles and other taxable fringe benefits has been added to wages, how S corporation owner health insurance is reported, and whether employee names, Social Security numbers, and payroll totals are accurate. Catching these items before the final payroll run helps avoid corrected W-2s and amended payroll returns."
 ---
 You may or may not get December snow in your part of the country, but in every locale, December is when snowballing payroll problems can come crashing down on businesses. They can begin forming months earlier when a bonus is promised, a company vehicle is used for personal errands, or an owner pays an insurance premium without informing the right people.
 
