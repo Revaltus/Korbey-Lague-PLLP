@@ -42,7 +42,7 @@ Bonuses are taxable wages and generally are subject to federal income tax withho
 
 Employees sometimes expect the net payment to equal the announced bonus. That can create confusion when taxes are withheld. Decide whether the approved amount is gross or net, and explain the treatment before payroll is processed. If management promises a specific take-home amount, the gross payment may need to be increased to cover the associated withholding, which raises the cost to the employer.
 
-Also consider the timing of deductions. A bonus may affect 401(k) deferrals, employer matching contributions, garnishments or other payroll-based items depending on the plan documents and employee elections. Confirm these details before submitting the payroll rather than trying to reverse transactions later. It is also worth checking with your advisor or employment counsel whether the bonus affects the regular rate used for overtime.
+Bonuses can also touch 401(k) deferrals, employer matches and garnishments, so confirm those details before submitting payroll.
 
 ## Calculate personal use of company vehicles
 
@@ -50,9 +50,7 @@ When an employee uses an employer-provided vehicle for personal purposes, the va
 
 To calculate the benefit, the company needs reliable mileage and usage records. Ask employees to submit business and personal mileage before the payroll cutoff. The calculation may also require the vehicle’s fair market value, the date it was first made available and amounts the employee reimbursed.
 
-Employers may be able to use a special accounting period for certain noncash fringe benefits, which can shift when late-year benefits are treated as paid. It applies only to eligible noncash benefits (not cash bonuses) and calls for employee notice and consistent treatment, so confirm the details with your advisor and payroll provider first.
-
-This flexibility can help with year-end processing, but it doesn’t make personal use tax-free.
+Some noncash fringe benefits may qualify for a special accounting period, so ask your advisor and payroll provider whether it applies. It doesn’t make personal use tax-free.
 
 ## Report S corporation owner health insurance
 
@@ -86,8 +84,6 @@ Compare year-to-date payroll reports with the general ledger and quarterly payro
 
 Review state and local payroll accounts as well, particularly if employees changed work locations or worked remotely in another jurisdiction. Make sure terminated employees, new hires and employees on leave are reflected properly.
 
-A reconciliation completed in November leaves time to correct the final regular payroll. It also gives the tax preparer cleaner records and reduces the chance that a discrepancy will surface during return preparation months later.
-
 ## Prepare for January filing requirements
 
 W-2s generally must be furnished to employees and filed with the Social Security Administration around the end of January, with timing adjusted when that date falls on a weekend. Extensions are limited, so it helps to build in a cushion.
@@ -99,8 +95,6 @@ Businesses also should review payments to independent contractors as part of the
 ## A smoother year-end starts in November
 
 Year-end payroll has a lot of moving parts. The processor can report only the information the business provides, and many of the most important items originate outside the payroll system.
-
-Use November to confirm your provider’s deadlines, finalize bonus plans, gather vehicle records, calculate S corporation shareholder health insurance and review other fringe benefits. Then verify employee data and reconcile payroll before the final run.
 
 Our team is happy to help identify taxable benefits, review unusual payments and coordinate the year-end reconciliation. A few organized conversations in November can prevent corrected forms, additional fees and a last-minute rush after the holidays.
 
