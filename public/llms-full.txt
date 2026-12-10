@@ -1222,3 +1222,501 @@ A conversation beats a blog post every time. The firm offers year-round support,
 [Talk with our team](/contact)
 
 ---
+
+## Resources
+
+### The December Cleanup That Keeps Your Tax Bill (and Your Prep Fees) Down in April
+URL: /resources/the-december-cleanup-that-keeps-your-tax-bill-and-your-prep
+
+Most contractors hit January with a profit number nobody trusts. The bank balance says one thing, the job reports say another, and the preparer asks for twelve months of cleanup before they can even start. That cleanup is billed by the hour. It also pushes you into filing season with no time left to act on anything that would have lowered the tax bill.
+
+December is your last window to fix both problems. Tax moves that count for this year have to happen by December 31, and the winter slowdown in Massachusetts and New Hampshire usually gives crews and office staff a few spare hours to get the books in order. Here is the year-end tax cleanup checklist we would hand a contractor across the table.
+
+## Why messy books cost you twice
+
+Untidy books cost you in two places. The first is the preparer's invoice. When a preparer has to reconcile accounts, sort uncategorized transactions, and chase down missing documents, that time is billable. Picture a 12-person excavation company where the return takes 6 hours when the books are clean and 20 when they are not. At a $200 hourly rate, that is a $2,800 difference, and none of it finds a single deduction. (That is a hypothetical, but the pattern is real.)
+
+The second cost is the tax bill itself. Books that are not current make it hard to see where you stand in December, and that is when you still have options: equipment purchases, retirement contributions, estimated payments, bonus timing. By March, those choices are already made, whether you made them on purpose or not.
+
+The firm's [construction accounting work](/industries/construction) is built around that gap: job-level numbers you can trust, so tax decisions come from real data rather than a guess in April.
+
+## Reconcile every bank, card, and loan account
+
+Start here, because everything else depends on it. Reconcile each business checking account, credit card, and loan through the end of November, then plan to close out December the first week of January.
+
+Contractors tend to have more accounts than they remember. There is the main operating account, a payroll account, a card for the foreman's fuel and supplies, a second card someone opened for a supplier, and equipment loans from the dealer. Each one needs to tie to a statement. Pay particular attention to:
+
+- Equipment and truck loans, where the payment needs to be split between principal and interest. Only the interest is an expense.
+- Owner draws and personal charges that landed on a business card.
+- Deposits that sit in undeposited funds or a clearing account for months.
+- Checks written in December that have not cleared yet.
+
+If your bookkeeping runs on cloud software, bank feeds and automation rules can do most of the matching. The point of automation is to take the grunt work off a person's plate so the review can be about decisions rather than data entry.
+
+## Clear the uncategorized pile and tie it to jobs
+
+Every set of books has a parking lot, usually called Ask My Accountant or Uncategorized Expense. Empty it. Ten thousand dollars sitting in there is ten thousand dollars your preparer has to research, and anything they cannot support may be treated as non-deductible.
+
+For contractors, categorizing is only half the job. The other half is assigning costs to the right job. Materials, subcontractor payments, rentals, fuel, and direct labor all belong to a job cost code, because that is how you learn which projects actually made money. Overhead stays in overhead. When a $6,400 lumber invoice is coded to the wrong job, one project looks great and another looks like a loser, and neither is true.
+
+A quick test: pull a job profitability report for your three biggest jobs this year. If the margins surprise you in a bad way, check coding before you check pricing.
+
+## Collect W-9s and 1099 data before January 31
+
+Subcontractors are the most common source of January scrambling. Forms 1099-NEC are due to the recipient and the IRS by January 31, and you cannot file them accurately without a legal name, address, and taxpayer ID for each sub.
+
+Go through your vendor list and pull everyone you paid for services during the year. Check each one for:
+
+- A signed W-9 on file.
+- Whether they are an individual, sole proprietor, or LLC, since corporations are generally exempt from 1099 reporting but your records should say why.
+- Total payments for the year, matched to your books, not a stack of invoices.
+- A current certificate of insurance and, where your contracts require it, lien waivers.
+
+The insurance certificates are not a tax item, but December is when they expire, and a sub working on an expired policy can become your problem. Our post on [year-end renewals](/resources/is-your-business-starting-the-new-year-expired-the-year-end) covers how to track those in one calendar.
+
+If a sub will not hand over a W-9, do not wait for them to come around. Ask the firm about backup withholding rules before you cut the next check.
+
+## Time equipment purchases by when they are in service
+
+The truck, excavator, or skid steer you have been eyeing may be worth buying before year-end. Depreciation rules, including Section 179 expensing and bonus depreciation, can let you deduct much of the cost in the year you start using the equipment. The key detail is that the equipment generally has to be placed in service by December 31, not just ordered or paid for.
+
+A machine sitting on a dealer's lot with a delivery date of January 8 does not count for this year. Neither does a deposit alone.
+
+That said, a deduction is not a reason to buy. Spending $80,000 to save a fraction of that in tax still leaves you $80,000 lighter on cash going into a slow season. Run the numbers on cash flow first, including the loan payment, and then look at the tax benefit. This is the kind of modeling the firm does in December, so the purchase fits your cash flow as well as your return.
+
+## Review work in progress, retainage, and change orders
+
+This is the construction-specific step that generic year-end checklists skip. Revenue and cost recognition on long jobs can swing your taxable income, and the numbers need to be right before December 31.
+
+Check these items:
+
+1. **Work in progress schedule.** Is it updated with costs to date, estimated costs to complete, and billings to date for each open job? Overbillings and underbillings should be calculated, not eyeballed.
+2. **Retainage.** Do your receivables show retainage separately, and do you know which jobs have retainage due soon?
+3. **Approved and pending change orders.** Work you did in November under a verbal change order but never billed is revenue you may be missing, or a collection problem waiting to happen.
+4. **Jobs that closed this year.** Confirm final costs are in and nothing is still coded to open.
+5. **Bad debts.** If a customer has clearly stopped paying, document your collection efforts now.
+
+The method your business uses to report income on long-term contracts affects when you pay tax, so changes to it are worth discussing before year-end rather than after.
+
+## Check estimated payments and retirement contributions
+
+Before December ends, compare your year-to-date profit to what you have paid in estimates. Owners of S corporations, partnerships, and sole proprietorships often pay on last year's numbers, which gets awkward after a strong year. The final federal estimated payment for a calendar-year taxpayer is due January 15, but knowing the amount in December leaves time to adjust withholding, payroll, or distributions as needed.
+
+Retirement contributions deserve the same look. Some plan decisions, particularly [safe harbor 401(k) timing](/resources/safe-harbor-401-k-plans-why-the-decisions-that-matter-get-ma), have to be made well before December 31. Others, like certain SEP contributions, can be made up to the filing deadline. Know which type you have before you assume you have until April.
+
+If you pay yourself or your crew year-end bonuses, the [November payroll checklist](/resources/the-november-payroll-audit-fix-bonus-withholding-company-car) covers withholding, company vehicle reporting, and S corporation health insurance, which are easy to get wrong and expensive to amend.
+
+## Document what you plan to deduct
+
+A deduction you cannot support is not worth much if you are audited. The IRS has [guidance on recordkeeping for small businesses](https://www.irs.gov/businesses/small-businesses-self-employed/recordkeeping), and the short version is that you need records showing the amount, the business purpose, and the date.
+
+For contractors, the usual weak spots are:
+
+- **Vehicle use.** A mileage log or usage record for trucks and vans, kept as you go. Reconstructing it in March rarely holds up.
+- **Tools and small equipment.** Photos or invoices for purchases paid in cash or on a personal card.
+- **Home office or shop space.** Square footage and use documented, if you claim it.
+- **Per diem and travel for out-of-town jobs.** Dates, locations, and job names.
+
+Snap photos of paper receipts and attach them to the transaction in your accounting system. It takes 30 seconds each and saves a long conversation later.
+
+## The December checklist at a glance
+
+| Task | Why it matters | Target date |
+|---|---|---|
+| Reconcile bank, card, and loan accounts | Gives your preparer a starting point they can trust | Through November by Dec 15 |
+| Clear uncategorized transactions | Reduces research time and billable hours | Dec 20 |
+| Check job cost coding on your largest jobs | Accurate margins and WIP | Dec 20 |
+| Collect W-9s and confirm 1099 totals | Avoids penalties and a January rush | Dec 31 |
+| Place planned equipment in service | Must happen in the tax year to be deductible | Dec 31 |
+| Update WIP, retainage, and change orders | Drives income recognition on open jobs | Dec 31 |
+| Compare profit to estimated payments | Prevents underpayment surprises | Dec 31 |
+| Confirm retirement plan deadlines | Some close well before year-end | Check now |
+| Back up receipts and mileage logs | Supports every deduction | Ongoing |
+
+## Make December the start of a year-round habit
+
+A once-a-year cleanup works, but it is the hard way to run a construction company. Monthly closes, job cost reviews, and a rolling cash forecast mean December is a quick check rather than a rescue. That is what the firm's [CPA services](/services/cpa-services) and year-round support are built to do, with automation handling routine entries so the team's time goes toward catching problems while there is still time to act.
+
+A useful goal: a monthly close in five business days. If your books reliably close by the fifth, year-end gets very quiet.
+
+## Common Questions
+
+**When should a contractor start a year-end tax cleanup?**
+
+Start in early to mid-November. That gives you time to reconcile accounts, fix job coding, and collect W-9s, with enough runway left in December to act on what you find. Starting on December 28 leaves you cleaning up with no time to make equipment, retirement, or payment decisions that must happen by December 31.
+
+**Does cleaning up my books really reduce tax preparation fees?**
+
+Yes, in most cases. Preparers bill for time, and reconciling accounts, sorting uncategorized transactions, and requesting missing documents is time-consuming. Hand over reconciled books, a current WIP schedule, and organized 1099 data, and the preparer can spend hours on tax planning rather than on research.
+
+**Do I need a W-9 from every subcontractor?**
+
+You should have one for every subcontractor or vendor you pay for services, whether or not you end up filing a 1099 for them. The form gives you the legal name and taxpayer ID needed for Form 1099-NEC, which is due January 31. Collect it before the first payment so you are not chasing it in January.
+
+**Can I buy equipment in December and deduct it this year?**
+
+Often yes, but the equipment generally must be placed in service by December 31, not just ordered. Weigh the cash impact too: a deduction reduces your tax, but you still spend the money. The firm can model both sides before you sign the purchase order.
+
+## Get your books ready before the calendar flips
+
+If you want a second set of eyes on your numbers before December 31, [schedule a conversation with the team](/contact). We will look at your books, your open jobs, and your planned equipment purchases, and tell you what is worth doing this month and what can wait.
+
+---
+
+
+### Is Your Construction Business Starting the New Year Expired? The Year-End Compliance Checklist
+URL: /resources/is-your-business-starting-the-new-year-expired-the-year-end
+
+Picture a general contractor who wins a bid in early January, goes to pull the permit, and finds out the Home Improvement Contractor registration lapsed over the holidays. Nobody did anything wrong. A renewal notice went to an old email address, a due date slid past in the December rush, and the business started the year out of good standing.
+
+This happens more than it should in construction, because contractors carry more expiring paperwork than almost anyone: trade licenses, state registrations, insurance policies, bonding, subcontractor certificates, and a pile of payroll filings that all cluster at the end of January. Tax planning gets the attention in December. Compliance gets whatever time is left.
+
+This checklist covers the second part. It is written for Massachusetts and New Hampshire contractors, and it takes about an hour to work through once you know where to look.
+
+## Why January 1 catches contractors off guard
+
+Three things stack up at once. Many licenses and registrations are set to expire on a calendar date or an anniversary, and a few renew on the holder's birthday. Insurance policies often renew at year-end to match the payroll audit cycle. And federal and state payroll filings for the fourth quarter all fall due within about 30 days of December 31.
+
+Construction adds seasonality. In January and February your crews are slower, your office staff is thin, and your attention is on spring backlog. A missed deadline in that window can sit unnoticed until a lender, a surety, or a general contractor asks for proof you are current. By then the fix costs more than the renewal would have.
+
+Good standing is the plain-language test. Can you hand a project owner, bank, or bonding company a current license, a current certificate of insurance, and a state record showing your entity is active? If any of the three is stale, you have a problem to solve before you have a job to bid.
+
+## Licenses and registrations that run on their own clocks
+
+Start with a single list of every credential your business and your people hold. Not the ones you remember. All of them.
+
+For most Massachusetts and New Hampshire contractors, that list includes some mix of these:
+
+- Construction supervisor licenses, which in Massachusetts renew on a multi-year cycle and require continuing education hours before you can renew.
+- Home Improvement Contractor registration for residential work in Massachusetts.
+- Trade licenses for electricians, plumbers, and gas fitters, some of which are tied to the individual's renewal date rather than the company's.
+- Local business certificates, municipal permits, and town-level registrations where you work.
+- Public-work prequalification, such as Massachusetts state certification for bidding on public projects, which runs on an annual cycle and leans on your financial statements.
+- Equipment-specific items like hoisting licenses, commercial driver credentials, and vehicle registrations for the fleet.
+
+For each one, record the number, the issuing agency, the expiration date, and who is responsible. Then set a reminder 90 days before the date, not 30. Continuing education and background paperwork take longer than anyone expects.
+
+The [SBA guide to licenses and permits](https://www.sba.gov/business-guide/launch-your-business/apply-licenses-permits) is a useful starting reference for what applies to your business type, but your state and town agencies set the actual dates.
+
+One more catch: building permits. A permit for a job that stalled in the fall may have lapsed under local rules. If a project is paused until spring, check whether the permit survives the pause.
+
+## State filings that decide your good standing
+
+Your entity has to be active with the state before anything else on the list matters. A business that is not in good standing can lose the ability to enforce contracts, open a bank account, or renew certain licenses.
+
+Here is what to confirm:
+
+- **Annual report.** New Hampshire entities file their annual report with the Secretary of State by April 1. Massachusetts timing depends on entity type and formation or fiscal year, so look up your own date instead of assuming it matches last year's.
+- **Registered agent and address.** If your registered agent moved, retired, or changed addresses, state notices may be going nowhere.
+- **Officer and manager information.** Annual reports ask who runs the company. If ownership changed this year, the record should say so.
+- **EIN responsible party.** An EIN does not expire, but the IRS expects you to report a change in the responsible party or mailing address within 60 days, using Form 8822-B.
+
+If you bought out a partner, added a member, or changed your entity structure this year, treat the state record as a to-do item right now. We see construction owners fix the operating agreement and forget the public filing entirely.
+
+## Insurance and bonding paperwork that quietly expires
+
+Insurance is where a lapse hurts the fastest. Massachusetts requires employers to carry workers' compensation, and a gap in coverage can mean stop-work orders and fines. General liability, commercial auto, umbrella, and builder's risk all have their own renewal dates, and they rarely line up.
+
+Check these four things in December:
+
+1. **Your own policies.** Confirm each one renews on time and that the payroll estimate on the workers' comp policy reflects this year's real crew, not last year's guess. An understated estimate becomes a premium audit bill.
+2. **Your subcontractors' certificates.** Pull a current certificate of insurance for every sub you paid this year. If a sub's coverage lapsed, your carrier may count their payroll against you at audit time.
+3. **Additional insured endorsements.** Owners and general contractors often require specific language. Make sure the renewed policy still carries it.
+4. **Surety and bank covenants.** Bonding companies and lenders usually want year-end financial statements within a set window. Know the deadline and whether they expect compiled, reviewed, or audited statements. Reviewed statements for contractors seeking surety credit are a regular part of the firm's quality-control work, and getting the format right the first time keeps your bonding capacity from stalling.
+
+## Payroll and 1099 deadlines that land in January
+
+This is the part of the calendar with real penalties attached, so here it is in one place. Confirm exact dates against the [IRS employment tax due dates](https://www.irs.gov/businesses/small-businesses-self-employed/employment-tax-due-dates) page each year, since weekends and holidays shift them.
+
+| Item | Typical due date | Why contractors get tripped up |
+|---|---|---|
+| W-2s to employees and to the SSA | January 31 | Seasonal and part-time crew members with old addresses |
+| 1099-NEC to subcontractors | January 31 | Missing W-9s, subs paid through multiple entities |
+| Form 941, Q4 | January 31 | Year-end bonuses and per diem coded incorrectly |
+| Form 940, federal unemployment | January 31 | State credit reduction and late state deposits |
+| State quarterly wage reports (MA and NH) | End of January | Headcount changes that were never updated |
+| Q4 individual estimated payments for pass-through owners | Mid-January | Cash spent on equipment before the payment was set aside |
+| OSHA 300A summary posting | February 1 through April 30 | Injury logs that were never closed out |
+
+The subcontractor piece deserves its own attention. If you collected a W-9 from every sub before the first payment, 1099 season is a 20-minute export. If you did not, you are chasing people in January who stopped answering the phone in November. A sub who never returns a W-9 may be subject to backup withholding, and that is a bad conversation to start in the last week of the month.
+
+Bonuses, company trucks, and owner health insurance also create W-2 reporting questions. Our [November payroll checklist](/resources/the-november-payroll-audit-fix-bonus-withholding-company-car) walks through those before the year closes, and the same thinking applies if you are reading this in December.
+
+## Estimated taxes and the year-end cash check
+
+Compliance and cash are connected. A contractor who finished the year with strong job profit and a new excavator can easily owe a fourth quarter estimate that the bank account cannot cover.
+
+Run this check in the last two weeks of December:
+
+- Compare year-to-date profit to the estimates already paid, federal and state.
+- Look at job-level profit, not just the P&L. Work in progress, over and under billings, and retainage all move taxable income.
+- Decide on equipment purchases and placed-in-service dates before December 31, not after.
+- Set aside the January estimated payment in a separate account the day you calculate it.
+
+This is where a forward-looking review earns its keep. A [CPA who knows construction](/industries/construction) can model the year-end number against your WIP schedule while there is still time to change the outcome. After January 1, you are only reporting what happened.
+
+## A 45-minute year-end audit you can run this month
+
+You do not need a consultant to start. Block 45 minutes and work through this sequence.
+
+1. **Build the master list (15 minutes).** Open a spreadsheet with one row per license, registration, policy, bond, and filing. Add columns for the issuer, the number, the expiration date, and the owner of the task.
+2. **Sort by date (5 minutes).** Anything expiring before April 30 goes to the top. Anything already past due goes in red.
+3. **Verify state status (10 minutes).** Look up your entity on the Massachusetts or New Hampshire Secretary of State site and confirm it shows active with the right agent and address.
+4. **Check the paper trail on subs (10 minutes).** Count subs paid this year. Count W-9s on file. Count current insurance certificates. The three numbers should match.
+5. **Assign and calendar (5 minutes).** Put each item on a shared calendar with a 90-day and a 30-day reminder, and give each one a named owner inside your company.
+
+The master list is the real prize. Once it exists, next December takes 15 minutes instead of 45. Many of our construction clients keep theirs in the same system as their books so renewals sit beside the financials. Automation does the nagging, and people stay free for the decisions that need judgment.
+
+If the list reveals something already lapsed, do not wait for the next convenient moment. Contact the agency, ask about reinstatement, and document the date. Penalties tend to grow with time, and most agencies treat a business that fixes the problem itself more kindly than one that gets caught.
+
+## Common Questions
+
+**What is a year-end business compliance checklist?**
+
+It is a short audit of everything that can expire or come due around December 31: licenses, state annual reports, insurance, bonding, payroll filings, 1099s, and estimated taxes. For contractors, it also covers subcontractor insurance certificates and W-9s. The goal is to confirm your business is in good standing before the new year starts, not after a penalty notice arrives.
+
+**When are W-2s and 1099-NECs due for a Massachusetts or New Hampshire contractor?**
+
+Federal W-2s and 1099-NECs are due to recipients and filed by January 31. Massachusetts also expects W-2 filings with the Department of Revenue by the same date. Because the dates can shift for weekends and holidays, check the current [IRS small business and self-employed resources](https://www.irs.gov/businesses/small-businesses-self-employed) before you file.
+
+**Does my EIN expire at year-end?**
+
+No. An EIN stays with your entity permanently. What does change is the information attached to it. If your responsible party or mailing address changes, report it to the IRS within 60 days on Form 8822-B so notices, including penalty notices, reach someone who can act on them.
+
+**What happens if my business is not in good standing with the state?**
+
+The consequences range from late fees to administrative dissolution, depending on the filing missed. In practice, the first sign is usually a bank, surety, or general contractor asking for a certificate of good standing you cannot produce. Reinstatement is almost always cheaper and faster than rebuilding the entity, so fix it as soon as you see it.
+
+## Start the year with a clean record
+
+A good year-end review is part tax, part housekeeping, and part cash planning, and it is easier with someone who sees all three. Korbey Lague works with Massachusetts and New Hampshire contractors year-round, not just in March, and the team can walk your renewal list, 1099 prep, and fourth quarter numbers alongside your [core CPA services](/services/cpa-services). If you want a second set of eyes before January arrives, [schedule a conversation with our team](/contact) and we will start with your calendar.
+
+---
+
+
+### Year-End Payroll Checklist for Contractors: Fix Bonuses, Company Trucks, and W-2 Errors in November
+URL: /resources/the-november-payroll-audit-fix-bonus-withholding-company-car
+
+Most W-2 corrections filed in January trace back to something that happened in a November or December payroll run. A year-end bonus gets taxed the wrong way. A superintendent's take-home truck never makes it onto his wages. A new hire's Social Security number has one digit flipped. None of these are hard to fix in November. All of them are annoying, and sometimes expensive, to fix in February.
+
+For contractors in Massachusetts and New Hampshire, the timing makes it worse. Job profit gets split into crew bonuses right as the season winds down, field staff are juggling trucks and tool allowances, and the office is trying to close out WIP schedules at the same moment. This year-end payroll checklist for construction companies is built around the three areas where we see the most avoidable errors: bonus withholding, company vehicle reporting, and W-2 accuracy.
+
+## Why a November payroll audit beats a January W-2 scramble
+
+A payroll error caught before December 31 is usually a quick adjustment on the next pay run. The same error caught after year-end means a Form W-2c, a Form 941-X, and sometimes a conversation with an employee who has already filed a return. The [IRS About Form W-2 page](https://www.irs.gov/forms-pubs/about-form-w-2) is the starting point for the form itself, and [Publication 15](https://www.irs.gov/publications/p15) covers the withholding rules behind it.
+
+The audit itself is short. Pull your year-to-date payroll register in early November and check three things:
+
+- Every bonus paid so far, and every bonus you plan to pay
+- Every vehicle, allowance, or perk that has a personal-use side
+- Every employee record: name, Social Security number, address, and wage totals by box
+
+If your payroll and job costing live in separate systems, this is also where you find out they disagree. That mismatch is one reason our [technology services](/services/technology-services) work often starts with payroll data flowing cleanly into the general ledger, so the register you review in November is the one you can trust.
+
+## Bonus withholding rules: pick the method before the checks print
+
+Bonuses count as supplemental wages. Federal income tax withholding on them can follow one of two methods, and the choice changes the take-home amount your crew sees.
+
+| Method | How it works | Best fit |
+|---|---|---|
+| Flat rate | Withhold a flat 22% federal income tax on the bonus, if it is paid separately from regular wages | Stand-alone year-end or job-completion bonuses |
+| Aggregate | Add the bonus to the regular paycheck and withhold as if the total were one regular payment | Bonuses paid on the same check as regular pay |
+
+Social Security (6.2%) and Medicare (1.45%) apply either way. If an employee receives more than $1 million in supplemental wages in a calendar year, the excess must be withheld at the top rate of 37%, but that is rare in the trades.
+
+Here is a concrete example. You pay a foreman a $5,000 job-completion bonus as a separate check. Flat-rate federal withholding is $1,100, Social Security is $310, and Medicare is $72.50. His net before state withholding is $3,517.50. If the same $5,000 rides along with a $1,800 regular paycheck under the aggregate method, the system treats $6,800 as one paycheck, and the withholding can land well above or below 22% depending on his W-4.
+
+Three bonus mistakes show up again and again in construction:
+
+- **The promised net bonus.** An owner says "you'll take home $5,000." That is a gross-up. At 22% federal plus 7.65% payroll tax, you need to pay roughly $7,107 gross, before Massachusetts withholding, to net $5,000.
+- **Bonuses paid off-system.** A cash or personal-check bonus never hits payroll, never gets taxed, and never shows on the W-2. It also never shows up in your job cost or your deduction.
+- **Inconsistent methods.** Using flat on one crew's bonuses and aggregate on another's, with no pattern, invites questions. Pick a policy and write it down.
+
+State treatment matters too. New Hampshire does not tax wages, so state withholding is not an issue for NH-only employees. Massachusetts employees are a different story, and any crew that lives in one state and works in the other needs a quick residency check before the final payroll.
+
+## Company trucks: personal use belongs on the W-2
+
+This is the area where we find the most unreported wages in construction. A company vehicle used for personal driving is a taxable fringe benefit. Its value gets added to the employee's wages and reported in Boxes 1, 3, and 5 of the W-2. [IRS Publication 15-B](https://www.irs.gov/publications/p15b) lays out the valuation rules in detail.
+
+Typical scenarios:
+
+- A superintendent takes an F-250 home each night and uses it for weekend errands.
+- An estimator drives a company SUV to bid walks and to a kid's hockey practice in the same afternoon.
+- An owner-employee of an S corporation drives a company truck for everything, because it is "the truck."
+
+Not every vehicle triggers the rule. Some heavy trucks and specially modified work vehicles qualify as "qualified nonpersonal use vehicles," and their use is not taxable. A standard pickup with a company logo on the door usually does not qualify by itself, so don't assume.
+
+There are three common ways to value personal use:
+
+1. **Commuting rule.** A flat $1.50 per one-way commute, which comes to $3 per round trip. For someone commuting 240 days a year, that is about $720 added to wages. It only works if the employer requires the take-home use for a business reason, has a written policy, and the employee has no other personal use. Weekend family trips break it.
+2. **Cents-per-mile rule.** Personal miles multiplied by the IRS standard mileage rate for the year. It requires a mileage log.
+3. **Annual lease value rule.** The vehicle's fair market value is used to find an annual lease figure, which is then prorated by personal-use percentage.
+
+All three depend on a mileage record. If your drivers do not keep logs today, November is the time to reconstruct what you can from fuel cards, GPS data, or job schedules, and to set up a simple monthly log going forward.
+
+One timing option is worth knowing about. Publication 15-B includes a special accounting rule that lets you treat fringe benefits provided in the last two months of the year as paid in the following year. It must be applied consistently and affects what lands on the W-2, so talk to your CPA before using it rather than after the W-2s are built.
+
+## Other construction fringe benefits worth a second look
+
+Trucks get the attention, but the same audit should cover the smaller items:
+
+- **Holiday gift cards.** Cash and cash equivalents are taxable wages no matter how small. Turkeys and hams are generally treated differently, but a $100 gift card is not.
+- **Per diem and travel reimbursements.** For crews working away from home, reimbursements must follow an accountable plan: business purpose, substantiation, and return of excess. Flat payments with no documentation are wages.
+- **Tool and boot allowances.** Same test. A flat monthly tool allowance paid without receipts is normally taxable.
+- **Health insurance for S corporation owners.** Premiums paid for a more-than-2% shareholder generally belong in Box 1 wages. Missing this is a classic W-2 error.
+- **Prevailing wage and union fringe.** If you run certified payroll on public jobs, make sure fringe amounts paid in cash are treated as wages and plan contributions are not double counted.
+
+The same discipline matters on the job-costing side. Bonuses and fringe benefits flow into labor burden. If they are missing from payroll, your job profitability reports are overstated, and the WIP schedule your surety reads is overstated with them. More on that is on our [construction accounting page](/industries/construction).
+
+## A W-2 preparation checklist to run in November
+
+Once bonuses and fringe benefits are sorted, check the data that feeds the form. This W-2 preparation checklist takes an hour or two for a company with 20 to 50 employees.
+
+- **Names and SSNs match Social Security records.** Compare each W-2 name to the Social Security card, not to a nickname on the timesheet.
+- **Addresses are current.** Seasonal crew often move between seasons.
+- **Box 1, Box 3, and Box 5 make sense together.** Box 1 is usually lower than Boxes 3 and 5 when employees defer into a 401(k). If Box 1 is higher than Box 3 for someone under the Social Security wage base, ask why.
+- **Retirement deferrals sit in Box 12 with the right code.** If you have a safe harbor plan, the November decisions on notices and contributions matter. We covered those in [our safe harbor 401(k) deadlines post](/resources/safe-harbor-401-k-plans-why-the-decisions-that-matter-get-ma).
+- **Box 12 code DD reports health coverage cost.** It is informational, not taxable, but it should be there if you meet the reporting threshold.
+- **Worker classification is settled.** The labor you treat as 1099 subcontractors should really be subcontractors. Misclassified employees are a separate problem from W-2 errors, and a much bigger one.
+- **State withholding is attributed correctly.** Employees working in both Massachusetts and New Hampshire need the right state wages reported.
+
+W-2s are due to employees and the Social Security Administration by January 31. Running this checklist in November gives you two months to fix what it finds.
+
+## A simple timeline for the last 60 days
+
+| When | What to do |
+|---|---|
+| Early November | Pull the YTD payroll register, list planned bonuses, inventory company vehicles and drivers |
+| Mid November | Decide bonus method and gross-up policy, start mileage logs, confirm fringe benefit treatment |
+| Early December | Fix employee data errors, run a test W-2 report, adjust withholding shortfalls |
+| Final December payroll | Process bonuses with the chosen method, add vehicle values, confirm year-end totals |
+| January | Review W-2s against the register, file by January 31 |
+
+Because we support clients year-round rather than just at tax time, this audit tends to be a short working session with the client's payroll contact, not a rescue project. Automation handles the data pulls and variance checks, which leaves the human time for the judgment calls: which valuation rule fits, which bonuses to pay before year-end, and how it all affects your tax planning.
+
+## Common Questions
+
+**Can I use the flat 22% rate on any bonus?**
+
+Only when the bonus is separately identified from regular wages, such as a stand-alone check, and when you withheld income tax from the employee's regular wages in the current or prior year. If it rides on a regular paycheck without being itemized, use the aggregate method. Either way, Social Security and Medicare apply in full.
+
+**Do drivers who only commute in a company truck owe tax on that use?**
+
+Yes, unless the vehicle qualifies as a nonpersonal use vehicle. For qualifying commuting-only arrangements with a written policy, you can value it at $1.50 each way. Add that amount to wages and include it in Boxes 1, 3, and 5. Any weekend or family use means a different valuation method.
+
+**What if I find a payroll error after December 31?**
+
+You can still fix it, but it takes more steps. Underreported wages usually require a Form W-2c to the employee and the SSA, plus a Form 941-X to correct the quarterly return. Catching it in a December payroll run is faster and avoids the amended filings entirely.
+
+## Get the audit done before the holidays
+
+If you would rather have a second set of eyes on your bonus plan, vehicle policy, and W-2 data before December, [schedule a conversation with our team](/contact). We will walk through your payroll register with you and tell you what to fix while there is still time to fix it.
+
+---
+
+
+### Safe Harbor 401(k) Deadlines for Contractors: Decide in November, Not December
+URL: /resources/safe-harbor-401-k-plans-why-the-decisions-that-matter-get-ma
+
+Most contractors we meet in Massachusetts and New Hampshire are good at planning the work and bad at planning the paperwork around it. That is understandable. Crews are staffed, bids are out, and the last quarter is when jobs get pushed to close before the weather turns. Then December arrives, someone mentions the 401(k), and the person running the plan discovers that the window to make the cheapest fix closed a few weeks ago.
+
+Safe harbor 401(k) deadlines are not complicated, but they are unforgiving. Several of them land around the first days of December for a calendar-year plan, which means the real decisions belong in November. This post walks through which dates matter, why construction companies get caught more than most, and what to ask before the holidays eat your calendar.
+
+One caution before we start. Plan rules vary by plan type (traditional safe harbor versus a QACA, a 3% nonelective contribution versus a match), and SECURE 2.0 has changed eligibility and start-date rules in the last few years. Treat this as a planning guide and confirm the specifics with your plan administrator or third-party administrator.
+
+## What a safe harbor plan does for a contractor
+
+A standard 401(k) has to pass annual nondiscrimination tests. The tests compare how much the highly compensated employees (usually owners and top earners) defer against how much everyone else defers. If your field crew contributes little and you contribute a lot, the plan fails, and the excess gets refunded to the owners as taxable income.
+
+A safe harbor plan skips that testing in exchange for a required employer contribution. Depending on the design, that is one of the following:
+
+- A nonelective contribution of 3% of pay to every eligible employee, whether or not they defer anything.
+- A basic match of 100% of the first 3% an employee defers plus 50% of the next 2%, which tops out at 4% of pay.
+- An enhanced match that is at least as generous as the basic match.
+- A QACA design, which adds automatic enrollment and allows a two-year vesting schedule.
+
+The contribution is deductible, and for a business with owners who want to defer heavily, that trade is often worth it. For the current limits on employee deferrals and total contributions, check the [IRS 401(k) plan overview](https://www.irs.gov/retirement-plans/plan-sponsor/401k-plan-overview), since the numbers adjust most years.
+
+## Why construction companies fail testing more often
+
+Construction payrolls make the testing problem worse. A typical contractor has a few owners or office staff earning well above average and a larger group of laborers and apprentices who are younger, paid hourly, and busy with other priorities. Those groups defer at very different rates. Add seasonal hiring and turnover, and the average deferral rate for the non-highly-compensated group drops further.
+
+Here is a realistic scenario. A 25-person excavation and site-work company has two owners and a project manager who want to defer the maximum. Most of the crew defers 1% or nothing. The plan fails the ADP test, and the owners get a refund of excess contributions. For a calendar-year plan, that refund generally has to go out by March 15 to avoid a 10% employer excise tax. The owners then pay income tax on money they thought was sheltered, in a year when they have already filed an estimate based on the wrong number.
+
+A safe harbor design removes that outcome. If eligible payroll is $1.4 million, a 3% nonelective contribution costs $42,000. That is real cash. It is also deductible, it buys certainty, and it replaces a testing exercise that was failing anyway. Whether it makes sense depends on payroll, owner deferrals, turnover, and what else is competing for cash that year.
+
+That last part is where [construction accounting](/industries/construction) context matters. A safe harbor contribution competes with equipment purchases, bonding capacity, and the cash needed to carry receivables on jobs that have not been paid yet.
+
+## The dates that close before the holidays
+
+For a calendar-year plan, the November-versus-December problem comes from a handful of cutoffs. The table below shows the common ones. Your plan document and administrator control the final dates, and rules differ between plan types.
+
+| Timing | What happens | Why it matters |
+|---|---|---|
+| Early October through about December 1 | Window for the annual safe harbor notice for the following plan year (30 to 90 days before the year starts), for plans using a match | Miss it and the plan may lose safe harbor status for the year, which brings testing back |
+| About December 1 | Generally the last day to amend a plan to a 3% nonelective safe harbor for the current year | After this date the fix is still possible, but it can cost more (see below) |
+| December 31 | Last day for employees to have deferrals withheld from paychecks in the year | Owners who want to hit their deferral maximum need payroll set correctly before the last pay date |
+| March 15 (calendar-year plan) | Refund deadline for excess contributions to avoid the 10% excise tax | This is the failure scenario, and it arrives after the year is closed |
+| Tax return due date, including extensions | Employer contributions must be made by this date to be deducted for the year | Gives room to fund, but only if the plan design was settled earlier |
+
+Two details deserve extra attention.
+
+First, the notice. Plans that use a match generally need to give eligible employees a written notice before the plan year begins. A nonelective safe harbor plan generally does not need the annual notice anymore, but a plan that wants to switch to it mid-stream still has amendment deadlines to meet. If you hired a crew of seasonal workers in October, they may be eligible and need the notice too.
+
+Second, the late-adoption option. Rules allow an employer to adopt a nonelective safe harbor contribution after the 30-day-before-year-end mark, but at a higher level, generally 4% of pay instead of 3%, and with a later deadline for adopting it. On that $1.4 million payroll, the extra 1% is $14,000. Waiting until December or later can easily cost more than the work it takes to decide in November.
+
+## What your year-end tax projection has to say about it
+
+This is the part most plan administrators cannot see. They know the plan. They do not know your job profitability, how much of the year's income is sitting in jobs that will close in January, or whether you are about to write a large check for a skid steer.
+
+A good November conversation puts four numbers on the table:
+
+1. **Projected taxable income for the year.** For contractors, that depends on how jobs are being recognized and how much work in progress is on the books. A WIP schedule that is current changes this number a lot.
+2. **Planned equipment purchases.** If you expect to take a large depreciation deduction, the retirement deduction may be worth less this year than it would be next year.
+3. **Owner deferral targets.** Are owners already on pace to hit their maximum through payroll, or does payroll need to be adjusted for the last pay periods?
+4. **Cash on hand and what is committed.** A 3% contribution on payroll is a known cost. Whether it fits comfortably after retainage, payables, and tax payments is a separate question.
+
+Those answers drive plan design. Sometimes a 3% nonelective contribution is clearly right. Sometimes a match is cheaper because many employees will not defer anyway. Sometimes the answer is to hold off for a year and keep testing. The point is that the choice should come from your numbers, not from whichever deadline happens to be in front of you.
+
+## Prevailing wage and union work can change the math
+
+If your company bids public or prevailing-wage jobs, contributions to a retirement plan may count toward the required fringe benefit rate on those projects, depending on the plan and the job. That can offset part of the cost of a safe harbor contribution, because money you were already paying as cash wages in lieu of benefits may be redirected into the plan.
+
+Union employees are often covered by a separate collectively bargained plan and may be excluded from your 401(k). That affects who counts as eligible payroll, and so it affects the cost of a nonelective contribution. Both points are worth raising with your administrator, since the details depend on how the plan document is written.
+
+## Questions to settle in November
+
+You do not need to become a plan expert. You need a short list of answers, ideally before Thanksgiving:
+
+- Is the plan currently a safe harbor plan, and which type (nonelective, basic match, enhanced match, QACA)?
+- Has the notice gone out to every eligible employee, including recent hires and seasonal staff?
+- If the plan is failing testing, what would a switch cost compared with the projected refund and tax hit?
+- Do the plan's eligibility and entry dates reflect recent SECURE 2.0 changes, including the rules around long-term part-time employees?
+- Is payroll set so owner deferrals will reach the target by the last pay date of the year?
+- Is cash earmarked to fund the employer contribution by the return due date?
+
+If any answer is "I'm not sure," that is useful information in itself. It is far easier to find out in the first week of November than in the last week of December.
+
+## How we help contractors get this done
+
+Our role is the coordination that falls between the plan administrator, your payroll provider, and your tax return. The administrator knows the plan. Payroll knows the deductions. Someone needs to know whether the combination makes sense for your tax picture, and that is where our [managed advisory services](/services/managed-advisory-services) and year-round [CPA services](/services/cpa-services) come in. Because the work is automated where it can be, the time goes into the projection and the decision rather than into re-keying numbers.
+
+## Common Questions
+
+**When is the safe harbor 401(k) notice due for a calendar-year plan?**
+
+Plans that use a match generally need to deliver the notice between 30 and 90 days before the plan year begins. For a plan year starting January 1, that is roughly early October through the first days of December. Nonelective safe harbor plans generally no longer need the annual notice, but confirm with your administrator.
+
+**Can I switch to a safe harbor plan after the year is almost over?**
+
+Often yes, but it can cost more. Rules generally allow a plan to adopt a 3% nonelective safe harbor up to 30 days before year-end, and a 4% nonelective contribution after that, with a later deadline. On $1.4 million of eligible payroll, that extra 1% is $14,000, so the November decision is cheaper.
+
+**Is the employer contribution deductible?**
+
+Generally yes. Employer contributions are deductible for the year when made by the business's tax return due date, including extensions. The plan design, however, needs to be settled on time, and the cash has to be available. A projection tells you how large the deduction is worth.
+
+## Put the dates on your calendar this week
+
+If your plan year ends December 31, the best time to look at your safe harbor options is right now. [Contact our team](/contact) and we will walk through your payroll, your year-end tax projection, and your current plan design with you, then coordinate with your plan administrator before the notice and amendment windows close.
+
+---
