@@ -17,7 +17,7 @@ canonical_url: https://korbeylague.flywheelsites.com/resources/safe-harbor-401-k
 schema_markup: "BlogPosting"
 answer_block: "For a calendar-year plan, the safe harbor notice window for match plans runs from roughly early October to the first days of December, and the cheapest point to switch to a 3% nonelective safe harbor is about 30 days before year-end. Waiting past that can raise the required contribution to 4% of pay. Contractors should make the decision in November, using a year-end tax projection, and confirm details with their plan administrator."
 ---
-*By Korbey Lague PLLP, the strategic financial partner for business owners in Massachusetts and New Hampshire. We provide Managed Advisory Services, Technology Services, Succession & Growth Advisory, and Core CPA Services.*
+*By Korbey Lague PLLP, the strategic financial partner for business owners in Massachusetts, New Hampshire and across New England. We provide Managed Advisory Services, Technology Services, Succession & Growth Advisory, and Tax and Accounting services.*
 
 November may not seem like a natural time to think about next year’s retirement plan. Business owners are usually focused on year-end sales, holiday schedules, tax planning and everything else that needs attention before December 31.
 
