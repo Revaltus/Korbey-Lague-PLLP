@@ -37,6 +37,8 @@ Start by listing your business insurance policies, renewal dates, and the person
 - Has the type or amount of customer data you collect, store, or share changed, or have the systems and vendors handling it changed?
 - Has the business begun taking on larger projects, or work under contracts with specialized insurance requirements?
 
+If you're weighing coverage against growth, such as new hires, equipment, or bigger projects, our [Managed Advisory Services](/services/managed-advisory-services/) can help you model cash flow and plan ahead before the renewal date arrives.
+
 Share those changes with your insurance agent or broker and ask whether the current coverage still meets your needs. Review the limits, deductibles, exclusions, and any certificates or endorsements that clients, landlords, or lenders require. If you’re considering another provider, allow enough time to compare the coverage itself, not just the premium.
 
 December can also be a good time to compare options before a policy renews automatically. Check the policy’s notice requirements so you know how much time you have to make a change. Insurance terms vary, so get specific answers from your agent before relying on assumptions about what a policy covers.
