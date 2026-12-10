@@ -84,3 +84,9 @@ You may discover that some time-sensitive items deserve more careful review or e
 
 If you’d like help organizing your year-end records and planning for upcoming business obligations, contact our firm. We can help you identify the financial and administrative items to put on your calendar, and spreadsheets!
 
+## Have questions? Our team is here to help
+
+Not sure which renewals belong on your list, or how to organize them? Reach out to our team at Korbey Lague PLLP. We're happy to talk through your questions and help you start the new year with a clear plan.
+
+[Contact our team](/contact)
+
