@@ -62,7 +62,7 @@ This reporting is important because it helps support the shareholder’s potenti
 
 Gather the full-year premium amount in November, then update it for any final December payment before the payroll cutoff. Include premiums paid directly by the corporation and qualifying amounts paid by the shareholder and reimbursed by the corporation. Coordinate with your trusted tax advisor when ownership, family attribution or the insurance arrangement makes the treatment unclear.
 
-This is where our Core CPA Services come in. Our team handles tax planning and preparation for business owners, so we can line up the W-2 reporting with the owner's return and catch mismatches before they turn into corrections.
+This is where our [Core CPA Services](/services/cpa-services/) come in. Our team handles tax planning and preparation for business owners, so we can line up the W-2 reporting with the owner's return and catch mismatches before they turn into corrections.
 
 ## Identify other taxable fringe benefits
 
