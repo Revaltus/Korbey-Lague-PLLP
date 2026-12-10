@@ -75,7 +75,7 @@ A useful approach is to organize records by year and type, with clear filenames 
 
 ## Leave a short list of questions for your tax preparer
 
-Some items may remain uncertain after your review. That's normal, and it's exactly what your [tax preparer](/services/core-cpa-services) is there for. Rather than delaying the entire cleanup, make a concise list. It might include items such as these:
+Some items may remain uncertain after your review. That's normal, and it's exactly what your [tax preparer](/services/cpa-services/) is there for. Rather than delaying the entire cleanup, make a concise list. It might include items such as these:
 
 - Large equipment purchases
 - Personal charges paid from business accounts
