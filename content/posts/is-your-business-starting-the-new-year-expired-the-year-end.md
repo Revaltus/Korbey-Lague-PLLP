@@ -81,51 +81,6 @@ You may discover that some time-sensitive items deserve more careful review or e
 
 If you’d like help organizing your year-end records and planning for upcoming business obligations, contact our firm. We can help you identify the financial and administrative items to put on your calendar, and spreadsheets!
 
-<<<REMOVE_START>>>## Licenses and registrations that run on their own clocks
-
-Start with a single list of every credential your business and your people hold. Not the ones you remember. All of them.
-
-For most Massachusetts and New Hampshire contractors, that list includes some mix of these:
-
-- Construction supervisor licenses, which in Massachusetts renew on a multi-year cycle and require continuing education hours before you can renew.
-- Home Improvement Contractor registration for residential work in Massachusetts.
-- Trade licenses for electricians, plumbers, and gas fitters, some of which are tied to the individual's renewal date rather than the company's.
-- Local business certificates, municipal permits, and town-level registrations where you work.
-- Public-work prequalification, such as Massachusetts state certification for bidding on public projects, which runs on an annual cycle and leans on your financial statements.
-- Equipment-specific items like hoisting licenses, commercial driver credentials, and vehicle registrations for the fleet.
-
-For each one, record the number, the issuing agency, the expiration date, and who is responsible. Then set a reminder 90 days before the date, not 30. Continuing education and background paperwork take longer than anyone expects.
-
-The [SBA guide to licenses and permits](https://www.sba.gov/business-guide/launch-your-business/apply-licenses-permits) is a useful starting reference for what applies to your business type, but your state and town agencies set the actual dates.
-
-One more catch: building permits. A permit for a job that stalled in the fall may have lapsed under local rules. If a project is paused until spring, check whether the permit survives the pause.
-
-## State filings that decide your good standing
-
-Your entity has to be active with the state before anything else on the list matters. A business that is not in good standing can lose the ability to enforce contracts, open a bank account, or renew certain licenses.
-
-Here is what to confirm:
-
-- **Annual report.** New Hampshire entities file their annual report with the Secretary of State by April 1. Massachusetts timing depends on entity type and formation or fiscal year, so look up your own date instead of assuming it matches last year's.
-- **Registered agent and address.** If your registered agent moved, retired, or changed addresses, state notices may be going nowhere.
-- **Officer and manager information.** Annual reports ask who runs the company. If ownership changed this year, the record should say so.
-- **EIN responsible party.** An EIN does not expire, but the IRS expects you to report a change in the responsible party or mailing address within 60 days, using Form 8822-B.
-
-If you bought out a partner, added a member, or changed your entity structure this year, treat the state record as a to-do item right now. We see construction owners fix the operating agreement and forget the public filing entirely.
-
-## Insurance and bonding paperwork that quietly expires
-
-Insurance is where a lapse hurts the fastest. Massachusetts requires employers to carry workers' compensation, and a gap in coverage can mean stop-work orders and fines. General liability, commercial auto, umbrella, and builder's risk all have their own renewal dates, and they rarely line up.
-
-![Insurance certificates and policy documents spread on a desk](/content-assets/insurance-certificate-paperwork-desk.jpg)
-
-Check these four things in December:
-
-1. **Your own policies.** Confirm each one renews on time and that the payroll estimate on the workers' comp policy reflects this year's real crew, not last year's guess. An understated estimate becomes a premium audit bill.
-2. **Your subcontractors' certificates.** Pull a current certificate of insurance for every sub you paid this year. If a sub's coverage lapsed, your carrier may count their payroll against you at audit time.
-3. **Additional insured endorsements.** Owners and general contractors often require specific language. Make sure the renewed policy still carries it.
-4. **Surety and bank covenants.** Bonding companies and lenders usually want year-end financial statements within a set window. Know the deadline and whether they expect compiled, reviewed, or audited statements. Reviewed statements for contractors seeking surety credit are a regular part of the firm's quality-control work, and getting the format right the first time keeps your bonding capacity from stalling.
-
 ## Payroll and 1099 deadlines that land in January
 
 This is the part of the calendar with real penalties attached, so here it is in one place. Confirm exact dates against the [IRS employment tax due dates](https://www.irs.gov/businesses/small-businesses-self-employed/employment-tax-due-dates) page each year, since weekends and holidays shift them.
