@@ -1,5 +1,5 @@
 ---
-title: "Is Your Construction Business Starting the New Year Expired? The Year-End Compliance Checklist"
+title: "Don’t let your business start the new year expired"
 slug: is-your-business-starting-the-new-year-expired-the-year-end
 date: 2026-12-10
 content_type: blog
