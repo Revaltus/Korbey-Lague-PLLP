@@ -1,5 +1,5 @@
 ---
-title: "The December Cleanup That Keeps Your Tax Bill (and Your Prep Fees) Down in April"
+title: "The December Cleanup That Can Make Tax Season Less Costly"
 slug: the-december-cleanup-that-keeps-your-tax-bill-and-your-prep
 date: 2026-12-10
 content_type: blog
