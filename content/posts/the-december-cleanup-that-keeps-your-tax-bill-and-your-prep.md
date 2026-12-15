@@ -1,7 +1,7 @@
 ---
 title: "The December Cleanup That Can Make Tax Season Smoother"
 slug: the-december-cleanup-that-keeps-your-tax-bill-and-your-prep
-date: 2026-12-10
+date: 2026-12-01
 content_type: blog
 author: "Korbey Lague PLLP"
 excerpt: "A December bookkeeping cleanup can give your tax preparer clearer records and cut down on follow-up questions. Reconcile accounts, separate personal expenses, and clear unclear transactions."
