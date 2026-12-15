@@ -5,8 +5,8 @@ date: 2026-12-01
 content_type: blog
 author: "Korbey Lague PLLP"
 excerpt: "Insurance policies, auto-renewing contracts, licenses, and state filings all run on their own clocks. Here is how to gather them into one spreadsheet and calendar in December so your business starts January in good standing."
-image: contractor-reviewing-permits-job-site-office.jpg
-image_alt: "Contractor reviewing permits and paperwork at a construction job site"
+image: dont-let-your-business.jpg
+image_alt: "A desktop calendar flips from 2026 to 2027."
 tags: ["Year-End Planning", "Compliance", "Business Renewals"]
 categories: [c-cf23ee]
 meta_title: "Year-End Business Renewal Checklist: Licenses, Insurance"
