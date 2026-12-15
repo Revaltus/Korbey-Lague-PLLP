@@ -5,8 +5,8 @@ date: 2026-12-01
 content_type: blog
 author: "Korbey Lague PLLP"
 excerpt: "A December bookkeeping cleanup can give your tax preparer clearer records and cut down on follow-up questions. Reconcile accounts, separate personal expenses, and clear unclear transactions."
-image: contractor-reviewing-year-end-books-at-job-site-office.jpg
-image_alt: "Construction company owner reviewing year-end financial paperwork at a desk in a job site office"
+image: december-clean-up.jpg
+image_alt: "A person thumbs through file folder on a clean modern desk."
 tags: ["Year-End Tax Planning", "Construction", "Bookkeeping", "Tax Preparation"]
 categories: [c-cf23ee, c-3af6ab]
 meta_title: "December Bookkeeping Cleanup for Smoother Tax Prep"
