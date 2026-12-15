@@ -5,8 +5,8 @@ date: 2026-11-01
 content_type: blog
 author: "Korbey Lague PLLP"
 excerpt: "A short November payroll checkup can prevent most January W-2 corrections. Here is what to check on bonus withholding, company vehicle reporting, fringe benefits, and employee data."
-image: contractor-reviewing-payroll-paperwork-office.jpg
-image_alt: "A construction company owner reviewing payroll paperwork at a desk with a hard hat nearby"
+image: bonuses.jpg
+image_alt: "An employee receives an envelope with their company bonus inside."
 tags: ["Payroll", "Construction", "Year-End Tax Planning", "W-2"]
 categories: [c-cf23ee]
 meta_title: "Bonuses, Company Cars, and W-2s: November Payroll Checklist"
