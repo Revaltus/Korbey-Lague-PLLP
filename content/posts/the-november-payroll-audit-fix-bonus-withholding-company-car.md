@@ -1,7 +1,7 @@
 ---
 title: "Bonuses, company cars, and W-2s: The November payroll checklist"
 slug: the-november-payroll-audit-fix-bonus-withholding-company-car
-date: 2026-12-10
+date: 2026-11-01
 content_type: blog
 author: "Korbey Lague PLLP"
 excerpt: "A short November payroll checkup can prevent most January W-2 corrections. Here is what to check on bonus withholding, company vehicle reporting, fringe benefits, and employee data."
