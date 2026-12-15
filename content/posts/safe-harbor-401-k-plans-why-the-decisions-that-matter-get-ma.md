@@ -1,7 +1,7 @@
 ---
 title: "Safe harbor, safe timing: Why your 401(k) decisions happen in November"
 slug: safe-harbor-401-k-plans-why-the-decisions-that-matter-get-ma
-date: 2026-12-10
+date: 2026-11-01
 content_type: blog
 author: "Korbey Lague PLLP"
 excerpt: "Safe harbor notice windows, plan amendment timing, and contribution decisions often come due before the holidays. November is a smart month for Massachusetts and New Hampshire business owners to get ahead of them."

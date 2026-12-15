@@ -1,7 +1,7 @@
 ---
 title: "Don’t let your business start the new year expired"
 slug: is-your-business-starting-the-new-year-expired-the-year-end
-date: 2026-12-10
+date: 2026-12-01
 content_type: blog
 author: "Korbey Lague PLLP"
 excerpt: "Insurance policies, auto-renewing contracts, licenses, and state filings all run on their own clocks. Here is how to gather them into one spreadsheet and calendar in December so your business starts January in good standing."
