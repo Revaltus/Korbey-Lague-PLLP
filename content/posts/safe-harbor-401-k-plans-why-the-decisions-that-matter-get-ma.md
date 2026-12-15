@@ -5,8 +5,8 @@ date: 2026-11-01
 content_type: blog
 author: "Korbey Lague PLLP"
 excerpt: "Safe harbor notice windows, plan amendment timing, and contribution decisions often come due before the holidays. November is a smart month for Massachusetts and New Hampshire business owners to get ahead of them."
-image: contractor-reviewing-plans-job-site.jpg
-image_alt: "Construction contractor reviewing paperwork at a job site before year-end"
+image: 401k.jpg
+image_alt: "Senior couple review financial and retirement account documents."
 tags: ["401(k) planning", "Construction", "Year-end tax planning", "Retirement plans"]
 categories: [c-cf23ee, c-3af6ab]
 meta_title: "Safe Harbor 401(k) Deadlines: Decide in November"
