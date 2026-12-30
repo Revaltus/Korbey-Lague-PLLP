@@ -16,6 +16,7 @@ secondary_keywords: ["owner compensation and distributions", "business partner a
 canonical_url: https://korbeylague.flywheelsites.com/resources/the-meeting-business-owners-must-have-to-kick-off-the-new-ye
 schema_markup: "BlogPosting"
 answer_block: "An annual business planning meeting is a single 90-minute session held in the first two weeks of January, where owners and their CPA review last year's results, set measurable targets, settle owner pay and distributions, and decide on major purchases. It should end with a written action list showing who does what by when."
+faq_block: [{"question":"How long should an early-January business owner meeting take?","answer":"Plan for 90 minutes, with a short prep request sent a week earlier. That is enough to review last year, set five or six targets, settle owner pay, discuss major purchases, and write an action list. If you are also discussing a partner buyout or sale, schedule a separate session so the core agenda stays focused."},{"question":"When is the best time to hold the meeting?","answer":"The first two weeks of January work well for most owners. Last year's results are fresh, the calendar is lighter, and many tax-related decisions still have flexibility. If your books are not fully closed yet, hold the meeting with preliminary figures and update your targets once final financials are ready."},{"question":"Do we need our CPA there, or can the owners handle it alone?","answer":"Owners can run the operational discussion, but a CPA adds tax modeling for owner pay, equipment, and entity questions, plus accountability for follow-through. Involving your CPA early means decisions are evaluated before they are made. Our team is happy to join and help facilitate."},{"question":"What should we bring to the meeting?","answer":"Bring prior-year financial statements, key reports, your sales pipeline, an expense budget, owner compensation and distribution history, entity details, and any quotes or financing terms for planned purchases. Send a short prep request a week ahead so everyone arrives ready and the 90 minutes stay focused."},{"question":"Is this meeting only useful for businesses with several owners?","answer":"No. Single-owner businesses benefit too, since the agenda covers targets, cash flow, owner pay, and major purchases. With one owner, the CPA often plays the role of a sounding board and accountability partner. The written action list matters just as much when you are the only decision maker."},{"question":"What does the IRS say about owner pay in an S corporation?","answer":"The IRS says officers who perform services for an S corporation are generally employees, and the corporation should pay reasonable compensation through payroll before distributions. Rules and details vary by situation, so review the IRS Small Business and Self-Employed Tax Center and confirm your approach with your CPA."},{"question":"How often should we revisit the plan during the year?","answer":"A short quarterly check-in works well. Schedule the next one before anyone leaves the January meeting. Each check-in reviews progress against your targets, updates your cash outlook, and adjusts the action list while there is still time to make changes."}]
 ---
 Most business owners are great at planning the next project, the next hire, or the next sale. Planning the next twelve months is harder, and then March shows up with estimated taxes, lender paperwork, an unexpected equipment need, and questions about how owner distributions should work. The fix is not complicated. Block out one structured meeting in the first two weeks of January, bring the right reports, and leave with a written list of who is doing what by when.
 
@@ -134,3 +135,27 @@ Owners can run the operational discussion, but a CPA adds the tax modeling for o
 ## Put the meeting on the calendar
 
 If you would like a CPA at the table who brings the right reports, the tax modeling, and a written action list, [schedule your January planning meeting with Korbey Lague](/contact). Our team will help you get it on the calendar before the year gets busy.
+
+<!-- block: faq-accordion -->
+## Frequently Asked Questions
+
+**Q: How long should an early-January business owner meeting take?**
+A: Plan for 90 minutes, with a short prep request sent a week earlier. That is enough to review last year, set five or six targets, settle owner pay, discuss major purchases, and write an action list. If you are also discussing a partner buyout or sale, schedule a separate session so the core agenda stays focused.
+
+**Q: When is the best time to hold the meeting?**
+A: The first two weeks of January work well for most owners. Last year's results are fresh, the calendar is lighter, and many tax-related decisions still have flexibility. If your books are not fully closed yet, hold the meeting with preliminary figures and update your targets once final financials are ready.
+
+**Q: Do we need our CPA there, or can the owners handle it alone?**
+A: Owners can run the operational discussion, but a CPA adds tax modeling for owner pay, equipment, and entity questions, plus accountability for follow-through. Involving your CPA early means decisions are evaluated before they are made. Our team is happy to join and help facilitate.
+
+**Q: What should we bring to the meeting?**
+A: Bring prior-year financial statements, key reports, your sales pipeline, an expense budget, owner compensation and distribution history, entity details, and any quotes or financing terms for planned purchases. Send a short prep request a week ahead so everyone arrives ready and the 90 minutes stay focused.
+
+**Q: Is this meeting only useful for businesses with several owners?**
+A: No. Single-owner businesses benefit too, since the agenda covers targets, cash flow, owner pay, and major purchases. With one owner, the CPA often plays the role of a sounding board and accountability partner. The written action list matters just as much when you are the only decision maker.
+
+**Q: What does the IRS say about owner pay in an S corporation?**
+A: The IRS says officers who perform services for an S corporation are generally employees, and the corporation should pay reasonable compensation through payroll before distributions. Rules and details vary by situation, so review the IRS Small Business and Self-Employed Tax Center and confirm your approach with your CPA.
+
+**Q: How often should we revisit the plan during the year?**
+A: A short quarterly check-in works well. Schedule the next one before anyone leaves the January meeting. Each check-in reviews progress against your targets, updates your cash outlook, and adjusts the action list while there is still time to make changes.
