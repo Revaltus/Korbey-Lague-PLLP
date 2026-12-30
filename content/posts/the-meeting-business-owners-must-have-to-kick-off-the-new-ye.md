@@ -1,41 +1,41 @@
 ---
-title: "The year-end meeting every contractor should hold in January"
+title: "The Early-January Meeting Every Business Owner Needs"
 slug: the-meeting-business-owners-must-have-to-kick-off-the-new-ye
 date: 2026-12-28
 content_type: blog
 author: "Kelsey Korbey, CPA"
-excerpt: "One structured 90-minute meeting can settle job profitability, owner pay, distributions, and equipment decisions before busy season starts. Here is the agenda for Massachusetts and New Hampshire contractors."
+excerpt: "One structured 90-minute meeting in the first two weeks of January can settle targets, owner pay, distributions, and major purchases before the year gets busy. Here is a simple agenda for Massachusetts and New Hampshire business owners."
 image: contractor-owners-planning-meeting-blueprints.jpg
-image_alt: "Construction company owners reviewing plans and financial reports around a conference table"
-tags: ["construction", "business planning", "owner compensation", "year-end"]
+image_alt: "Business owners reviewing financial reports and plans around a conference table"
+tags: ["business planning", "owner compensation", "annual planning", "January"]
 categories: [c-cf23ee]
-meta_title: "Year-End Business Owner Meeting: A Contractor's Agenda"
-meta_description: "Run a year-end business owner meeting for your construction company: review job profit, set targets, settle owner pay, and leave with a written action list."
-target_keyword: "year-end business owner meeting"
-secondary_keywords: ["owner compensation and distributions", "business partner annual review", "annual business planning meeting", "business goals checklist for owners", "year-end business owner meeting for Construction"]
+meta_title: "Early-January Business Owner Planning Meeting Agenda"
+meta_description: "Hold an annual business planning meeting in the first two weeks of January: review results, set targets, settle owner pay, and leave with a written action list."
+target_keyword: "annual business planning meeting"
+secondary_keywords: ["owner compensation and distributions", "business partner annual review", "January business planning meeting", "business goals checklist for owners", "business owner meeting agenda"]
 canonical_url: https://korbeylague.flywheelsites.com/resources/the-meeting-business-owners-must-have-to-kick-off-the-new-ye
 schema_markup: "BlogPosting"
-answer_block: "A year-end business owner meeting is a single 90-minute session, ideally in early January, where owners and their CPA review last year's results, set measurable targets, settle owner pay and distributions, and decide on major purchases. For contractors, it should start with job-level profitability and WIP schedules and end with a written action list showing who does what by when."
+answer_block: "An annual business planning meeting is a single 90-minute session held in the first two weeks of January, where owners and their CPA review last year's results, set measurable targets, settle owner pay and distributions, and decide on major purchases. It should end with a written action list showing who does what by when."
 ---
-Most contractors are great at planning the next job and terrible at planning the next twelve months. Then March shows up. Estimated taxes, bonding renewals, a truck that died in February, and a partner asking why distributions look different this year, all landing in the same week as the busiest stretch of bidding. The fix is not complicated. Block out one structured meeting in January, bring the right numbers, and leave with a written list of who is doing what by when.
+Most business owners are great at planning the next project, the next hire, or the next sale. Planning the next twelve months is harder, and then March shows up with estimated taxes, lender paperwork, an unexpected equipment need, and questions about how owner distributions should work. The fix is not complicated. Block out one structured meeting in the first two weeks of January, bring the right reports, and leave with a written list of who is doing what by when.
 
-This post lays out that meeting for construction company owners in Massachusetts and New Hampshire: who attends, what to bring, how to spend ninety minutes, and what decisions to settle before the season starts.
+This post lays out that meeting for business owners in Massachusetts and New Hampshire: who attends, what to bring, how to spend ninety minutes, and what to settle early. It is general information, not tax or legal advice, so confirm specifics with your CPA.
 
-## Why January beats March for this conversation
+## Why the first two weeks of January work well
 
-January is quiet in a useful way. Exterior crews are slowed by New England weather, bid season is warming up but not yet frantic, and last year's books are close enough to closing that the numbers are still fresh. By April the calendar is full, and decisions get made in the truck between job sites.
+Early January is a natural reset. The calendar is lighter, last year's results are fresh, and the new year's plan is still flexible. By spring, decisions tend to get made on the fly.
 
-There is also a hard financial reason. Many of the choices that shape your tax bill, such as owner pay, equipment purchases, retirement plan contributions, and entity structure, are far easier to adjust early in the year than after it ends. Fewer options remain once the year is closed. A January meeting turns those choices from reactions into plans.
+There is also a practical reason. Many choices that affect your tax picture, such as owner pay, equipment purchases, retirement plan contributions, and entity structure, offer more options early in the year than after it ends. A January meeting turns those choices from reactions into plans.
 
-The meeting also changes what the owner sees. Historical reporting tells you what happened. A planning meeting asks what you want to happen and what it will cost in cash, tax, and bonding capacity. That is the difference between an accountant who files and a financial partner who plans with you, and it is how the Korbey Lague team approaches year-round work with contractors.
+The meeting also changes what an owner sees. Financial reports show what happened. A planning meeting asks what you want to happen and what it will mean for cash, taxes, and borrowing capacity. That forward view is how our team approaches year-round work with business owners.
 
 ## Who should be in the room
 
-Keep the group small. Every owner or partner with a say in compensation, the person who runs the books (a controller, office manager, or bookkeeper), and your CPA. If you have a lead project manager or estimator who drives your backlog, invite them for the first half only.
+Keep the group small: every owner or partner with a say in compensation, the person who manages the books (a controller, office manager, or bookkeeper), and your CPA. If a key leader drives your sales or operations plan, invite them for the first half.
 
-The CPA's job here is facilitation. Your CPA brings the tax implications, models the what-if scenarios, and keeps a running list of commitments so the meeting does not dissolve into a good conversation with no follow-through. If your accountant only calls you in March, that is worth noticing.
+Your CPA's role is to bring the tax considerations, model the what-if scenarios, and keep a running list of commitments so a good conversation turns into follow-through. Our team is glad to help facilitate.
 
-One rule: no phones, no jobsite interruptions. Ninety uninterrupted minutes is enough.
+One ground rule: no phones and no interruptions. Ninety focused minutes is enough.
 
 ## A ninety-minute agenda you can copy
 
@@ -43,89 +43,79 @@ Here is the format, with what to bring for each block.
 
 | Block | Time | What to bring |
 |---|---|---|
-| Review last year | 25 min | Year-end financials, final WIP schedule, job profitability by project |
-| Set this year's targets | 20 min | Current backlog, bid pipeline, overhead budget |
-| Owner pay and distributions | 20 min | Year-to-date compensation, distribution history, entity details |
-| Equipment and major purchases | 15 min | Quotes, financing terms, replacement list |
+| Review last year | 25 min | Prior-year financial statements, key reports, results by product, service, or customer |
+| Set this year's targets | 20 min | Current sales pipeline, goals, expense budget |
+| Owner pay and distributions | 20 min | Prior-year compensation, distribution history, entity details |
+| Equipment and major purchases | 15 min | Quotes, financing terms, wish list |
 | Action list | 10 min | A shared document everyone can see |
 
-Send a short prep request a week ahead so no one is hunting for reports in the room. If your closing process drags into February, that is its own agenda item. The [Technology Services](/services/technology-services) team helps contractors tighten the close so reports like these are ready when the meeting is.
+Send a short prep request a week ahead so everyone arrives with reports in hand. If getting those reports takes a while, that is useful to know, and our [Technology Services](/services/technology-services) team can help streamline your monthly close so numbers are ready when you need them.
 
-## Review last year by job, not just by total
+## Review last year in detail
 
-A profit and loss statement can look fine while two jobs quietly lose money and three others carry the company. Start with the jobs.
+A summary report tells only part of the story. Look underneath it at what drives your results: products, services, customers, locations, or projects, whichever fits your business. Compare what you expected with what happened, and ask a few questions out loud:
 
-![Construction manager reviewing job cost reports on a laptop at a jobsite trailer](/content-assets/construction-job-cost-review-laptop.jpg)
+- Which areas performed better than planned, and what made the difference?
+- Which fell short, and was the cause pricing, costs, timing, or something outside your control?
+- Are any customer balances open longer than you would like?
+- Where did your time and your team's time create the most value?
 
-Pull a list of every project closed or substantially worked last year and compare three numbers: estimated gross margin at bid, final gross margin, and the gap. A few questions to ask out loud:
-
-- Which jobs came in more than three points below the bid margin, and why? Labor burden, change orders that were never priced, material escalation, or rework?
-- Did your WIP schedule show overbillings or underbillings at year-end, and did they surprise anyone? A large underbilling position means you funded the customer's project with your own cash.
-- How much retainage is still outstanding, and how old is it?
-- Which customer types or job sizes produced the best margin per hour of management time?
-
-A quick illustration: say a remodeler with $3.5 million in revenue discovers that its small service jobs ran at 31 percent gross margin while its large additions ran at 19 percent. That is not a reason to abandon additions. It is a reason to reprice them, or to stop discounting to win them. You only see that pattern when the meeting starts with job-level data. If you want a closer look at how this reporting works, the firm's [construction accounting](/industries/construction) page covers job costing and WIP schedules in more detail.
+Imagine a hypothetical business that finds one service line quietly produces more of its profit than the others. That insight could shape pricing, staffing, or marketing for the year. Patterns like that show up when the meeting starts with detailed data.
 
 Finish this block by naming one lesson. Just one. Write it down.
 
 ## Set targets you can measure
 
-Vague goals like "grow" and "be more profitable" fail because nobody can tell in July whether they are on track. Convert each goal into a number, a date, and an owner.
+Broad goals like "grow" or "be more profitable" are hard to track. Convert each goal into a measure, a date, and an owner. A workable target set might include:
 
-For a contractor, a workable target set looks like this:
+- **Profit margin:** a target for the business overall and for new work
+- **Sales pipeline:** what you want secured by the end of the first and second quarters
+- **Overhead:** a spending ceiling, reviewed quarterly
+- **Cash:** a minimum operating balance, often expressed as weeks of payroll and expenses
+- **Receivables:** a goal for how quickly customers pay
+- **Financing:** what your lender or other stakeholders need to see from you
 
-- **Gross margin:** a company-wide percentage, plus a floor for any single bid
-- **Backlog:** months of work secured by April 1 and by July 1
-- **Overhead:** a fixed dollar ceiling, reviewed quarterly
-- **Cash:** a minimum operating balance, often expressed as weeks of payroll and overhead
-- **Receivables:** a target for days outstanding, and a rule for when retainage gets chased
-- **Bonding:** the single-job and aggregate capacity your surety needs to see to support the work you want to bid
+The [SBA's guidance on planning your business](https://www.sba.gov/business-guide/plan-your-business) is a useful reference if you want a framework for turning goals into a written plan. A short list of five or six targets is easier to follow all year.
 
-The [SBA's guidance on planning your business](https://www.sba.gov/business-guide/plan-your-business) is a useful reference if you want a framework for turning goals into a written plan. Keep it to five or six targets. Ten targets is a wish list.
-
-Then build a simple forward view: a twelve-month cash flow outlook that reflects seasonality. If your slowest cash months are January and February, and your equipment loan payments do not care, you want to know that in January, not February. This is the kind of forward-looking analysis that [managed advisory services](/services/managed-advisory-services) are built around.
+Then build a simple forward view: a twelve-month cash flow outlook that reflects your seasonality. Knowing your tighter cash months in January gives you time to plan for them. This is the kind of forward-looking analysis that [managed advisory services](/services/managed-advisory-services) are built around.
 
 ## Settle owner pay and distributions before the first draw
 
-This is the block where owners tend to rush, and it is the one that causes the most friction later. Decide it on purpose.
+This block deserves real time, because clear decisions here prevent friction later.
 
-For an S corporation, the IRS expects owners who work in the business to be paid reasonable compensation through payroll before taking distributions. Your CPA can document the basis, which includes your role, hours, and what comparable roles pay, so the number is defensible rather than guessed. The IRS [Small Business and Self-Employed Tax Center](https://www.irs.gov/businesses/small-businesses-self-employed) is a good starting point for the general rules.
+For an S corporation, the IRS says officers who perform services for the corporation are generally employees, and the corporation should pay reasonable compensation through payroll before distributions are taken. Your CPA can help document the basis, which typically considers your role, duties, and what comparable positions pay. The IRS [Small Business and Self-Employed Tax Center](https://www.irs.gov/businesses/small-businesses-self-employed) is a good starting point for the general rules.
 
 Cover these points in the meeting:
 
 1. **Salary level.** What does each working owner earn through payroll, and does it match the role?
 2. **Distribution policy.** Quarterly, monthly, or tied to cash thresholds? Writing a rule such as "distributions only when the cash floor is met" removes the monthly debate.
-3. **Estimated tax payments.** Owners of pass-through entities generally owe quarterly estimates, with dates in April, June, September, and January. Agree on the amounts now so those payments are funded, not improvised.
+3. **Estimated tax payments.** Owners of pass-through entities often make estimated tax payments throughout the year. The IRS publishes the current due dates and rules, so confirm them with your CPA and plan how those payments will be funded.
 4. **Partner fairness.** If ownership percentages and hours worked differ, make sure the compensation structure reflects both, and that the operating agreement agrees with what you are actually doing.
 5. **Entity check.** If profit has changed meaningfully, ask whether the current structure still fits.
 
-A concrete example: two partners in an excavation company each want to take $15,000 a month. The cash model shows that in February and March, with frost laws limiting hauling and receivables slow, that draw would drop the account below payroll coverage. The agreed fix is a smaller base draw plus a true-up distribution in June. That is a five-minute decision in January. In March it is an argument.
+Consider a hypothetical business with two working owners who both want regular monthly draws. A cash forecast might show that, during a slower season, those draws would strain payroll coverage. One possible approach is a smaller base draw with a true-up later in the year. Settled in January, that is a short conversation. Settled under pressure, it is a harder one.
 
 ## Decide on equipment and major purchases
 
-Contractors buy big things, and the tax treatment depends on timing and classification. Bring the list of trucks, excavators, lifts, or software you expect to replace or add, along with the financing quotes.
+Most businesses have a few big purchases on the horizon, such as vehicles, machinery, technology, or space. Bring your list along with any financing quotes.
 
-![Excavator and heavy equipment parked in a contractor's equipment yard](/content-assets/excavator-construction-equipment-yard.jpg)
+For each item, ask three questions. Will it pay for itself through added revenue or efficiency? What will the payment do to monthly cash during your slowest season? And how will it be treated for tax purposes? Depreciation and expensing rules, including Section 179 and bonus depreciation, change from time to time, so your CPA should confirm the current rules on IRS.gov before you commit. Your CPA can then model the options so you see the cash and tax effects side by side.
 
-For each, ask three questions. Does it pay for itself in billable hours or higher margin? What does the loan payment do to monthly cash during the slow season? And how will it be depreciated, whether through Section 179, bonus depreciation, or regular schedules? Your CPA can model the options so you see the cash and tax effect side by side before signing anything.
-
-It also helps to settle how you will treat ongoing maintenance and upgrades. The line between a deductible repair and a capital improvement is narrower than most owners think. The firm's post on [repairs vs capital improvements for contractors](/resources/understanding-the-difference-between-repairs-and-capital-imp) walks through the tests.
-
-If you are also thinking about a bigger move, such as buying out a partner, acquiring a smaller competitor, or eventually selling, put it on the table now, even if only as a three-year topic. Early awareness shapes how you build the next two years of financials.
+If you are also thinking about a bigger move, such as a partner buyout, an acquisition, or eventually selling, put it on the table now, even if only as a three-year topic. Early awareness shapes how you build the next two years of financials.
 
 ## Leave with a written action list
 
 The last ten minutes are the most valuable. Open a shared document and capture every decision as an action with three parts: what, who, and by when.
 
-A sample list from a mid-sized general contractor might read:
+A hypothetical action list might read:
 
-- Reprice small service work to a 28 percent minimum margin. Owner and lead estimator, by February 15.
-- Set up quarterly estimated payment transfers in the bank. Controller, by January 31.
+- Review pricing on lower-margin offerings. Owner and sales lead, by mid-February.
+- Set up transfers for estimated tax payments. Controller, by the end of January.
 - Update the operating agreement to reflect the new distribution rule. Partners and attorney, by March 1.
-- Send year-end financials and WIP schedule to the surety. CPA and controller, by March 15.
-- Get two financing quotes on the replacement dump truck. Operations lead, by February 28.
+- Send prior-year financials to the lender. CPA and controller, by mid-March.
+- Gather financing quotes for a planned equipment purchase. Operations lead, by the end of February.
 
-Schedule a 30-minute check-in for the end of each quarter before anyone leaves the room. The meeting only works if it repeats. A quarterly check-in is where you learn that the margin target slipped in April, while there is still time to fix it.
+Schedule a short check-in at the end of each quarter before anyone leaves the room. The meeting works best when it repeats, because a quarterly check-in shows you what has drifted while there is still time to adjust.
 
 ## Common Questions
 
@@ -143,4 +133,4 @@ Owners can run the operational discussion, but a CPA adds the tax modeling for o
 
 ## Put the meeting on the calendar
 
-If you would like a CPA at the table who brings the job-level numbers, the tax modeling, and a written action list, [contact Korbey Lague](/contact) and we will help you set up your January meeting before busy season does it for you.
+If you would like a CPA at the table who brings the right reports, the tax modeling, and a written action list, [schedule your January planning meeting with Korbey Lague](/contact). Our team will help you get it on the calendar before the year gets busy.
