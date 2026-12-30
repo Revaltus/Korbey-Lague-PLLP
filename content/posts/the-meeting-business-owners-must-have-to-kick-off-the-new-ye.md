@@ -8,7 +8,7 @@ excerpt: "One structured 90-minute meeting in the first two weeks of January can
 image: korbey-lague-january-business-meeting.png
 image_alt: "Business owners reviewing financial reports and plans around a conference table"
 tags: ["business planning", "owner compensation", "annual planning", "January"]
-categories: [c-cf23ee]
+categories: [c-830057]
 meta_title: "Early-January Business Owner Planning Meeting Agenda"
 meta_description: "Hold an annual business planning meeting in the first two weeks of January: review results, set targets, settle owner pay, and leave with a written action list."
 target_keyword: "annual business planning meeting"
