@@ -30,6 +30,11 @@
       "id": "c-3af6ab",
       "name": "Professional Services",
       "slug": "professional-services"
+    },
+    {
+      "id": "c-830057",
+      "name": "Insights",
+      "slug": "insights"
     }
   ]
 }
