@@ -56,31 +56,31 @@ A helpful rule of thumb: a repair keeps the asset on the same path, while a rest
 
 ## Three safe harbors that settle most small purchases
 
-The regulations give you elections and safe harbors so you do not have to run the three tests on every invoice. For a contractor, these do the heavy lifting.
+The regulations offer elections and safe harbors so you do not have to run the three tests on every invoice. The IRS sets the dollar limits and updates its guidance from time to time, so confirm current figures before relying on any of them.
 
-| Safe harbor | What it covers | Key limits | How you claim it |
+| Safe harbor | What it covers | How it works | How you claim it |
 |---|---|---|---|
-| De minimis safe harbor | Items and invoice lines you deduct instead of capitalizing | $2,500 per invoice or item without an audited financial statement; $5,000 with one | Annual election statement attached to a timely filed original return, including extensions |
-| Routine maintenance safe harbor | Recurring work to keep property in ordinary operating condition | Work you reasonably expect to perform more than once during the property's class life (more than once in 10 years for buildings) | Applies automatically when you meet it; no election |
-| Small taxpayer safe harbor for buildings | Repairs, maintenance, and improvements to a building | Building basis of $1 million or less, average gross receipts of $10 million or less, and total spending for the year of no more than the lesser of $10,000 or 2 percent of basis | Annual election statement with the return |
+| De minimis safe harbor | Lower-cost items and invoice lines you deduct instead of capitalizing | An IRS-set limit per item or invoice, which differs depending on whether you have an applicable financial statement | Annual election statement attached to a timely filed original return, including extensions |
+| Routine maintenance safe harbor | Recurring work that keeps property in ordinary operating condition | Work you reasonably expect to perform more than once during the property's class life | Applies automatically when you meet it; no election |
+| Small taxpayer safe harbor for buildings | Repairs, maintenance, and improvements to a building you own | Available to eligible businesses within IRS limits on building basis, gross receipts, and annual spending | Annual election statement with the return |
 
 ### The de minimis safe harbor election
 
-This one is the workhorse. With the de minimis safe harbor election in place, a $2,300 laser level, a $1,800 concrete saw, or a $900 set of lockout equipment is deducted when you buy it, without any analysis of whether it is a unit of property or a materials item. Without an applicable financial statement, you do not need a written policy, though keeping one is smart. If you do have audited financials, you need a written capitalization policy in place at the start of the year.
+This is the workhorse. With the election in place, qualifying lower-cost purchases are deducted when you buy them, without analyzing whether each one is a unit of property or a materials item. A written accounting policy is a smart habit, and it is required if you have an applicable financial statement.
 
-Two cautions. The election is made every year. Skip the statement on a return and you have lost the protection for that year. And it is applied consistently to all qualifying purchases, so you cannot pick and choose which invoices to run through it.
+Two things to remember. The election is made every year, so the statement needs to be on each return. And it applies consistently to all qualifying purchases, so you cannot pick and choose which invoices to run through it.
 
 ### The routine maintenance safe harbor
 
-The routine maintenance safe harbor protects the dull, recurring work: brake jobs, tire replacements, hydraulic hoses, filters, fluids, undercarriage adjustments, repainting a shop floor on a schedule. The test is whether you reasonably expect to do the work more than once during the asset's class life. Many construction machines have a class life of five or six years, so a service you expect to do every two years qualifies. The key is documentation: manufacturer service intervals, your own history, and a note on why the work was expected.
+This safe harbor protects the recurring work that keeps property running: scheduled servicing, replacing consumable parts, and periodic refinishing. The test is whether you reasonably expect to do the work more than once during the asset's class life. Documentation helps, such as manufacturer service intervals, your own maintenance history, and a short note on why the work was expected.
 
-The safe harbor does not cover a betterment or an adaptation, and it does not cover work that is really a one-time replacement of a major part.
+It does not cover a betterment or an adaptation, or work that is really a one-time replacement of a major part.
 
 ### The small taxpayer safe harbor for buildings
 
-If you own your shop, the small taxpayer safe harbor can be valuable. Say your shop has an unadjusted basis of $450,000. The cap is the lesser of $10,000 or 2 percent, which is $9,000. If total spending on that building for the year, repairs and improvements together, stays under $9,000, you can deduct all of it. Go a dollar over and the safe harbor disappears for the whole building that year.
+If you own your building, this safe harbor can be valuable. When total spending on the building for the year stays within the IRS limit, you can deduct all of it. Exceed the limit and the safe harbor does not apply to that building for the year.
 
-A wrinkle for contractors: many own the shop in a separate real estate LLC that rents it to the operating company. The test applies to the entity that owns the building, and gross receipts under common control can be aggregated, so check this before assuming you qualify.
+If a separate entity owns the building and leases it to your operating company, the test applies to the owning entity, and related businesses may need to be considered together. It is worth reviewing your structure before assuming you qualify.
 
 ## Worked examples from a contractor's year
 
