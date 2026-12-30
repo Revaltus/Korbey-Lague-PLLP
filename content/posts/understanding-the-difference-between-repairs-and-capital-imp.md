@@ -1,21 +1,21 @@
 ---
-title: "Repairs vs capital improvements: how contractors decide what to deduct now"
+title: "Repairs vs capital improvements: what to deduct now"
 slug: understanding-the-difference-between-repairs-and-capital-imp
 date: 2026-12-28
 content_type: article
 author: "Kelsey Korbey, CPA"
-excerpt: "The IRS tangible property regulations turn a simple question into a costly one. Here is a practical framework for contractors to classify roofs, HVAC, equipment overhauls, and small tools correctly."
+excerpt: "The IRS tangible property regulations decide whether spending is deducted now or recovered over time. Here is a plain-language framework for business owners, plus the safe harbors that simplify smaller purchases."
 image: contractor-reviewing-equipment-invoices.jpg
 image_alt: "Contractor reviewing equipment invoices at a construction yard next to an excavator"
-tags: ["Tax planning", "Construction", "Depreciation", "Tangible property regulations"]
+tags: ["Tax planning", "Depreciation", "Tangible property regulations"]
 categories: [c-cf23ee, c-3af6ab]
-meta_title: "Repairs vs Capital Improvements for Construction Firms"
-meta_description: "Repairs vs capital improvements for contractors: the betterment, adaptation and restoration tests, safe harbors, and a checklist to expense what you can."
+meta_title: "Repairs vs Capital Improvements for Business Owners"
+meta_description: "Repairs vs capital improvements for business owners: the betterment, adaptation and restoration tests, IRS safe harbors, and a checklist for each purchase."
 target_keyword: "repairs vs capital improvements"
-secondary_keywords: ["capitalize vs expense", "tangible property regulations", "de minimis safe harbor election", "routine maintenance safe harbor", "repairs vs capital improvements for Construction"]
+secondary_keywords: ["capitalize vs expense", "tangible property regulations", "de minimis safe harbor election", "routine maintenance safe harbor", "repairs vs capital improvements for business owners"]
 canonical_url: https://korbeylague.flywheelsites.com/resources/understanding-the-difference-between-repairs-and-capital-imp
 schema_markup: "Article"
-answer_block: "A repair keeps property in its ordinary operating condition and is deducted when paid. A capital improvement betters, adapts, or restores the property, so it is capitalized and depreciated, or recovered sooner through Section 179 or bonus depreciation. The de minimis ($2,500 per item without an audited financial statement), routine maintenance, and small taxpayer safe harbors settle many smaller contractor purchases."
+answer_block: "A repair keeps property in its ordinary operating condition and is generally deducted when paid. A capital improvement betters, adapts, or restores the property, so it is generally capitalized and depreciated, or recovered sooner through Section 179 or bonus depreciation. The de minimis, routine maintenance, and small taxpayer safe harbors simplify many smaller purchases."
 ---
 A contractor replaces a section of shop roof after a nor'easter, pays $9,000, and the bookkeeper codes it to repairs and maintenance. Six months later the same contractor rebuilds the engine on a skid steer and does the same thing. Both entries might be right. Both might be wrong. The IRS tangible property regulations decide which, and the answer changes whether you deduct the money this year or recover it slowly over years.
 
