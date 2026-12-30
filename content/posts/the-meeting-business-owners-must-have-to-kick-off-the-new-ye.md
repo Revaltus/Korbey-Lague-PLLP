@@ -1,7 +1,7 @@
 ---
 title: "The Early-January Meeting Every Business Owner Needs"
 slug: the-meeting-business-owners-must-have-to-kick-off-the-new-ye
-date: 2026-12-28
+date: 2027-01-01
 content_type: blog
 author: "Kelsey Korbey, CPA"
 excerpt: "One structured 90-minute meeting in the first two weeks of January can settle targets, owner pay, distributions, and major purchases before the year gets busy. Here is a simple agenda for Massachusetts and New Hampshire business owners."
