@@ -118,20 +118,6 @@ A hypothetical action list might read:
 
 Schedule a short check-in at the end of each quarter before anyone leaves the room. The meeting works best when it repeats, because a quarterly check-in shows you what has drifted while there is still time to adjust.
 
-## Common Questions
-
-**How long should a year-end business owner meeting take?**
-
-Plan for 90 minutes, with a short prep request sent a week earlier. That is enough to review job profitability, set five or six targets, settle owner pay, and write an action list. If you are also discussing a partner buyout or sale, schedule a separate session so the core agenda stays tight.
-
-**When is the best time to hold it?**
-
-The first or second week of January works for most contractors, once preliminary year-end numbers are available but before bid season and tax filing crowd the calendar. If your books close late, hold the meeting anyway with preliminary figures, then update the targets once final financials are in.
-
-**Do we need our CPA there, or can the owners handle it alone?**
-
-Owners can run the operational discussion, but a CPA adds the tax modeling for owner pay, equipment, and entity questions, plus the accountability to follow through. Contractors who involve their CPA early typically avoid year-end tax surprises because decisions are priced before they are made.
-
 ## Put the meeting on the calendar
 
 If you would like a CPA at the table who brings the right reports, the tax modeling, and a written action list, [schedule your January planning meeting with Korbey Lague](/contact). Our team will help you get it on the calendar before the year gets busy.
