@@ -16,6 +16,7 @@ secondary_keywords: ["capitalize vs expense", "tangible property regulations", "
 canonical_url: https://korbeylague.flywheelsites.com/resources/understanding-the-difference-between-repairs-and-capital-imp
 schema_markup: "Article"
 answer_block: "A repair keeps property in its ordinary operating condition and is generally deducted when paid. A capital improvement betters, adapts, or restores the property, so it is generally capitalized and depreciated, or recovered sooner through Section 179 or bonus depreciation. The de minimis, routine maintenance, and small taxpayer safe harbors simplify many smaller purchases."
+faq_block: [{"question":"What is the difference between a repair and a capital improvement?","answer":"A repair keeps property in its ordinary operating condition and is generally deducted in the year you pay for it. A capital improvement betters, adapts, or restores the property, so it is generally capitalized and recovered through depreciation, or sooner through Section 179 or bonus depreciation. The IRS tangible property regulations set out these three tests."},{"question":"What is the unit of property and why does it matter?","answer":"The unit of property is the item you measure the spending against. For equipment, it is generally everything that is functionally interdependent. For buildings, it is the structure and each major building system, such as HVAC or electrical. The same work can be minor against a large unit and significant against a small one."},{"question":"What is the de minimis safe harbor election?","answer":"It lets you deduct qualifying lower-cost items or invoice lines instead of capitalizing them, up to a limit the IRS sets. The limit depends on whether you have an applicable financial statement. You make the election each year by attaching a statement to your timely filed original return, including extensions."},{"question":"Do I have to make the safe harbor elections every year?","answer":"The de minimis and small taxpayer safe harbor elections are made annually with a statement attached to your timely filed original return, including extensions. The routine maintenance safe harbor needs no election, but documentation showing the work was reasonably expected to recur is a good idea."},{"question":"Can a capital improvement still be deducted in the first year?","answer":"Sometimes. Section 179 and bonus depreciation can allow much of the cost of qualifying property to be recovered in the year it is placed in service. Federal rules have changed in recent years, and Massachusetts and New Hampshire have their own conformity rules, so confirm the current rules for your situation."},{"question":"What if my tax accounting method for these costs needs to change?","answer":"The IRS provides procedures for changing an accounting method, generally using Form 3115 with an adjustment under Section 481(a) that accounts for the cumulative difference. Many changes follow automatic procedures, so amending every prior return is often unnecessary. A CPA can review your fixed asset schedule and explain the options."},{"question":"What records should I keep for repairs and improvements?","answer":"Keep itemized invoices that separate parts, labor, and upgrades, before and after photos, maintenance logs, and a short note explaining how you reached your conclusion. Good records support whichever treatment you choose and make year-end tax preparation smoother."}]
 ---
 Every business owns things that wear out: equipment, vehicles, computers, furniture, and the space you work in. Sooner or later each one gets fixed, upgraded, or replaced. The IRS tangible property regulations help decide whether that spending is deducted this year or recovered over time through depreciation.
 
@@ -148,3 +149,27 @@ It also connects to bigger decisions, such as whether to buy or lease, when to r
 ## Get your fixed asset schedule and safe harbor elections reviewed
 
 If you have a major repair, upgrade, or equipment purchase coming up, our team at Korbey Lague can help. We will review your fixed asset schedule, talk through which safe harbor elections may fit, and walk you through the federal and state considerations before you spend the money. [Schedule a fixed asset review](/contact) and we will start with the invoices you have on hand.
+
+<!-- block: faq-accordion -->
+## Frequently Asked Questions
+
+**Q: What is the difference between a repair and a capital improvement?**
+A: A repair keeps property in its ordinary operating condition and is generally deducted in the year you pay for it. A capital improvement betters, adapts, or restores the property, so it is generally capitalized and recovered through depreciation, or sooner through Section 179 or bonus depreciation. The IRS tangible property regulations set out these three tests.
+
+**Q: What is the unit of property and why does it matter?**
+A: The unit of property is the item you measure the spending against. For equipment, it is generally everything that is functionally interdependent. For buildings, it is the structure and each major building system, such as HVAC or electrical. The same work can be minor against a large unit and significant against a small one.
+
+**Q: What is the de minimis safe harbor election?**
+A: It lets you deduct qualifying lower-cost items or invoice lines instead of capitalizing them, up to a limit the IRS sets. The limit depends on whether you have an applicable financial statement. You make the election each year by attaching a statement to your timely filed original return, including extensions.
+
+**Q: Do I have to make the safe harbor elections every year?**
+A: The de minimis and small taxpayer safe harbor elections are made annually with a statement attached to your timely filed original return, including extensions. The routine maintenance safe harbor needs no election, but documentation showing the work was reasonably expected to recur is a good idea.
+
+**Q: Can a capital improvement still be deducted in the first year?**
+A: Sometimes. Section 179 and bonus depreciation can allow much of the cost of qualifying property to be recovered in the year it is placed in service. Federal rules have changed in recent years, and Massachusetts and New Hampshire have their own conformity rules, so confirm the current rules for your situation.
+
+**Q: What if my tax accounting method for these costs needs to change?**
+A: The IRS provides procedures for changing an accounting method, generally using Form 3115 with an adjustment under Section 481(a) that accounts for the cumulative difference. Many changes follow automatic procedures, so amending every prior return is often unnecessary. A CPA can review your fixed asset schedule and explain the options.
+
+**Q: What records should I keep for repairs and improvements?**
+A: Keep itemized invoices that separate parts, labor, and upgrades, before and after photos, maintenance logs, and a short note explaining how you reached your conclusion. Good records support whichever treatment you choose and make year-end tax preparation smoother.
