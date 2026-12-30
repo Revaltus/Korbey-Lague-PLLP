@@ -114,7 +114,7 @@ State rules matter too. Massachusetts and New Hampshire each have their own conf
 
 That makes the decision a three-way choice: deduct as a repair, capitalize and recover the cost quickly, or capitalize and depreciate over the regular life. The right path depends on your income this year, your outlook for next year, and your broader goals.
 
-## The cost of getting classification wrong
+## Why a consistent approach pays off
 
 A consistent approach to classification supports several goals:
 
@@ -127,42 +127,24 @@ For general rules on deductible business expenses, [IRS Publication 535](https:/
 
 ## A decision checklist for each invoice
 
-Use this order. Stop at the first step that gives you an answer.
+Work through these in order and stop at the first step that gives you an answer.
 
-1. **Is it under your de minimis threshold?** If you made the election and the item or invoice line is $2,500 or less, deduct it. Confirm you are not mixing in items that belong with a larger improvement.
-2. **Is it materials and supplies?** Incidental items like fasteners, consumables, and small parts are generally deducted when used or consumed.
-3. **Is it routine maintenance?** If it is work you expect to repeat during the asset's class life, and it keeps the asset in ordinary operating condition, deduct it. Keep the service log.
-4. **Is it a building under the small taxpayer limits?** Add up all building spending for the year, compare it to the lesser of $10,000 or 2 percent of basis, and elect if you qualify.
-5. **Does it pass the BAR tests?** Define the unit of property, then ask whether the work betters, adapts, or restores it. Any yes means capitalize.
-6. **If capitalizing, what is the best recovery?** Compare Section 179, bonus depreciation, and regular depreciation against this year's income, next year's outlook, and the Massachusetts or New Hampshire result.
-7. **Is it documented?** Save itemized invoices, photos before and after, and a short note on why you reached your conclusion. Five minutes now can save weeks in an exam.
+1. **Is it within your de minimis limit?** If you made the election and the item or invoice line qualifies, deduct it.
+2. **Is it materials and supplies?** Incidental items like consumables and small parts are generally deducted when used or consumed.
+3. **Is it routine maintenance?** If you expect to repeat the work during the asset's class life and it keeps the asset in ordinary operating condition, it is generally deductible.
+4. **Is it a building within the small taxpayer limits?** Total the year's spending on the building and compare it to the IRS limit.
+5. **Does it pass the betterment, adaptation, and restoration tests?** Define the unit of property, then ask whether the work betters, adapts, or restores it. If so, capitalize.
+6. **If capitalizing, what is the best way to recover the cost?** Compare Section 179, bonus depreciation, and regular depreciation, along with the state result.
+7. **Is it documented?** Keep itemized invoices, before and after photos, and a short note on how you reached your conclusion.
 
-The habit that makes this easiest is coding at the time of purchase instead of in December. A year-end cleanup, like the one in [our December cleanup guide](/resources/the-december-cleanup-that-keeps-your-tax-bill-and-your-prep), is much faster when invoices already carry notes about what was replaced and why. Automation helps here: rules in your accounting system can flag any single purchase above your threshold for review, so the questionable ones reach a CPA before they reach your tax return.
+Coding purchases at the time you make them, rather than at year end, makes all of this easier. Automation can help too: rules in your accounting system can flag larger purchases for review so questions get answered before the return is prepared.
 
 ## How this fits into year-round planning
 
-The best time to talk about repair versus capital improvement is before the roof goes on, not after the return is filed. Timing a purchase into the right tax year, deciding whether to use a safe harbor election, and modeling the Massachusetts impact all happen ahead of the work. That is the difference between reviewing history and planning around it, and it is why year-round support matters more than a once-a-year conversation.
+The best time to talk about repairs versus capital improvements is before the work begins, not after the return is filed. Timing a purchase, deciding whether to use a safe harbor election, and considering the state impact all happen ahead of the spending. That is the difference between reviewing history and planning around it, and it is why year-round support matters.
 
-For contractors, it also connects to bigger decisions: whether to buy or lease the next excavator, when to replace a fleet truck, and what a shop expansion does to your tax picture. Our [construction accounting and tax services](/industries/construction) are built around those decisions, and our [core CPA services](/services/cpa-services) cover the elections and fixed asset schedules behind them.
-
-## Common Questions
-
-**What is the difference between a repair and a capital improvement?**
-
-A repair keeps property in its ordinary operating condition and is deducted in the year you pay for it. A capital improvement betters, adapts, or restores the property, so you capitalize it and recover the cost through depreciation, or sooner through Section 179 or bonus depreciation. The IRS tangible property regulations set out these three tests.
-
-**Can I deduct a $5,000 equipment purchase in one year?**
-
-Usually yes. If you make the annual de minimis safe harbor election and have no audited financial statement, the limit is $2,500 per item or invoice, so a $5,000 item would not qualify. It could still be fully deducted through Section 179 or bonus depreciation, depending on the year's rules and your income.
-
-**Do I have to make the safe harbor elections every year?**
-
-Yes. The de minimis and small taxpayer safe harbor elections are made annually by attaching a statement to your timely filed original return, including extensions. The routine maintenance safe harbor needs no election, but it needs documentation showing the work was reasonably expected to recur.
-
-**What happens if I have been capitalizing or expensing incorrectly for years?**
-
-Usually the fix is an accounting method change on Form 3115, with a Section 481(a) adjustment that catches up the cumulative difference. Many of these changes follow automatic IRS procedures, so you do not need to amend every prior return. A CPA should review the fixed asset schedule first to size the adjustment.
+It also connects to bigger decisions, such as whether to buy or lease, when to replace key assets, and how an expansion affects your tax picture. Our [core CPA services](/services/cpa-services) cover the elections and fixed asset schedules behind those decisions.
 
 ## Get your fixed asset schedule and safe harbor elections reviewed
 
-If you have a roof, an engine rebuild, or a fleet purchase coming up, or you suspect past years were coded on instinct, bring it to the team at Korbey Lague. We will review your fixed asset schedule, confirm which safe harbor elections you should be making, and model the federal and Massachusetts or New Hampshire impact before you spend the money. [Schedule a conversation](/contact) and we will start with your actual invoices.
+If you have a major repair, upgrade, or equipment purchase coming up, our team at Korbey Lague can help. We will review your fixed asset schedule, talk through which safe harbor elections may fit, and walk you through the federal and state considerations before you spend the money. [Schedule a fixed asset review](/contact) and we will start with the invoices you have on hand.
