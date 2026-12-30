@@ -8,7 +8,7 @@ excerpt: "The IRS tangible property regulations decide whether spending is deduc
 image: korbey-lague-repairs-vs-improvements.png
 image_alt: "Contractor reviewing equipment invoices at a construction yard next to an excavator"
 tags: ["Tax planning", "Depreciation", "Tangible property regulations"]
-categories: [c-cf23ee, c-3af6ab]
+categories: [c-830057]
 meta_title: "Repairs vs Capital Improvements for Business Owners"
 meta_description: "Repairs vs capital improvements for business owners: the betterment, adaptation and restoration tests, IRS safe harbors, and a checklist for each purchase."
 target_keyword: "repairs vs capital improvements"
