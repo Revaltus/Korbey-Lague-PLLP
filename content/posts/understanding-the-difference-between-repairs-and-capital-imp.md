@@ -82,62 +82,48 @@ If you own your building, this safe harbor can be valuable. When total spending 
 
 If a separate entity owns the building and leases it to your operating company, the test applies to the owning entity, and related businesses may need to be considered together. It is worth reviewing your structure before assuming you qualify.
 
-## Worked examples from a contractor's year
+## Hypothetical examples
 
-The examples below use realistic numbers. Treat them as illustrations of the reasoning, not as a ruling for your facts.
+The scenarios below are hypothetical and simplified. They illustrate the reasoning, not a conclusion for your facts.
 
-![Roofing crew tearing off and replacing the roof of a commercial shop building](/content-assets/roofers-replacing-commercial-roof.jpg)
-
-| Spending | Likely treatment | Why |
+| Hypothetical situation | Often points toward | Why |
 |---|---|---|
-| $3,800 to replace storm-damaged shingles on one section of the shop roof | Repair | Small part of the roof, maintains the existing condition |
-| $64,000 full roof tear-off and replacement | Capitalize | Replaces a substantial structural part of the building |
-| $1,900 compressor repair on an office HVAC unit | Repair | Keeps the system operating as before |
-| $28,000 to replace the entire HVAC system | Capitalize | Restoration of a full building system |
-| $640 hydraulic hose swap on a loader | Deduct | Routine maintenance and under the de minimis threshold |
-| $2,400 brake job and tires on a dump truck | Deduct | Routine maintenance expected repeatedly in the truck's life |
-| $22,000 new engine for an eight-year-old excavator | Often capitalize | Replacement of a major component extends the machine's life |
-| $2,300 laser level | Deduct | Under the de minimis limit with the election |
+| Patching one section of a roof | Repair | Maintains the existing condition |
+| Replacing an entire roof | Capitalize | Replaces a substantial structural part of the building |
+| Repairing a compressor on an HVAC unit | Repair | Keeps the system operating as before |
+| Replacing an entire HVAC system | Capitalize | Restores a full building system |
+| Replacing filters, hoses, or tires on a regular schedule | Deduct | Routine maintenance expected to recur |
+| Installing a new major component that extends an asset's useful life | Often capitalize | Possible restoration or betterment |
+| Converting storage space to office space | Capitalize | Adaptation to a new use |
 
-### Roof patch versus roof replacement
+### Related work travels with the improvement
 
-Patching one section of a roof after a storm leaves the roof doing exactly what it did before. That is a repair, and it likely fits comfortably inside the small taxpayer safe harbor if it is the only work on the building that year. A full tear-off and new membrane replaces a substantial part of the building structure and is a restoration. You capitalize it, and it generally lands in the 39-year class, unless it qualifies for Section 179 treatment, which we cover below.
+When a project is a capital improvement, related work done because of it is generally capitalized too. If a business remodels a section of its office, the demolition, repairs, and rewiring that are part of that build-out typically belong with the improvement, even if an invoice describes them as repairs.
 
-### HVAC repair versus a new system
+### Itemized invoices help
 
-Here the unit of property matters. A compressor repair is a repair. A full system replacement is capitalized. The in-between case is a shop with four rooftop units where you replace one. The regulations test against the HVAC system as a whole, so the answer turns on whether that unit is a major component. A $9,000 unit in a system worth $60,000 may read very differently from a $9,000 unit in a $15,000 system. Document the reasoning either way.
-
-### Engine overhaul on an excavator
-
-This is where the three tests collide. A top-end rebuild that returns the engine to normal operating condition, done on a schedule, might be routine maintenance. Dropping in a brand new engine that resets the machine's useful life looks like a restoration. Add a higher-horsepower engine and you may also have a betterment. Ask the shop for itemized invoices that separate parts, labor, and any upgrades, because one lump-sum line makes the analysis nearly impossible.
-
-### Costs that ride along with an improvement
-
-When a project is a capital improvement, related work done because of it is capitalized too. If you gut a section of your office to add a new estimating room, the demolition, drywall repair, and electrical rerouting that are part of that build-out belong with the improvement. Coding them to repairs because the invoice says "repair" is a classic misstep.
+When a vendor separates parts, labor, and any upgrades, the analysis is much easier. A single lump-sum line makes it harder to tell routine work from an improvement, so itemized invoices are worth requesting.
 
 ## When capitalizing still produces a first-year deduction
 
 Capitalizing does not always mean waiting decades. Two provisions let you recover much of the cost in the year you place the asset in service.
 
-Section 179 lets you elect to expense qualifying property up to an annual limit, subject to a phase-out when total purchases are large. Beyond equipment, it can apply to certain improvements to nonresidential buildings, such as roofs, HVAC, fire protection, alarms, and security systems. Bonus depreciation allows an additional first-year deduction on qualifying property, and the percentage has changed several times in recent years. [IRS Publication 946](https://www.irs.gov/publications/p946) lays out the current limits and how each applies, and the figures should always be confirmed for the year the asset is placed in service.
+Section 179 lets you elect to expense qualifying property up to an annual limit, subject to a phase-out when total purchases are large. It can also apply to certain improvements to nonresidential buildings, such as roofs, HVAC, fire protection, alarms, and security systems. Bonus depreciation allows an additional first-year deduction on qualifying property. Federal legislation has changed both in recent years, so the rules that apply depend on when the property is acquired and placed in service. [IRS Publication 946](https://www.irs.gov/publications/p946) explains the current rules and how each applies.
 
-There is a state wrinkle. Massachusetts has its own rules for Section 179 and has historically not followed federal bonus depreciation, so a large federal deduction does not always mean the same deduction on the state return. New Hampshire's business taxes have their own conformity points. Modeling both before a big equipment or building purchase saves unpleasant surprises.
+State rules matter too. Massachusetts and New Hampshire each have their own conformity rules, so a federal deduction does not always produce the same result on a state return. Reviewing both before a major purchase helps avoid surprises.
 
-This means the repair-versus-capitalize decision is often really a three-way choice: deduct as a repair, capitalize and take a first-year deduction through Section 179 or bonus, or capitalize and depreciate over the regular life. The right answer depends on your income this year, expected income next year, and whether you want to keep deductions available for a lean year. A profitable contractor in a record year may want maximum deductions now. One bracing for a slower backlog may prefer to spread them.
+That makes the decision a three-way choice: deduct as a repair, capitalize and recover the cost quickly, or capitalize and depreciate over the regular life. The right path depends on your income this year, your outlook for next year, and your broader goals.
 
 ## The cost of getting classification wrong
 
-The penalties for bad classification rarely show up as a single dramatic bill. They show up as a slow drain.
+A consistent approach to classification supports several goals:
 
-**Lost deductions.** Capitalize something that should have been expensed and you push deductions into later years. Over several years, that is real cash paid to the IRS earlier than necessary.
+- **Timing of deductions:** Costs are recovered in the right year, which supports cash flow planning.
+- **Accurate returns:** Consistent treatment makes returns easier to prepare and to support if questions arise.
+- **Clear financials:** Lenders and other financial partners often review your balance sheet, and an accurate fixed asset schedule helps them understand your assets.
+- **Straightforward updates:** If a tax accounting method needs adjusting, the IRS provides procedures for doing so, generally using Form 3115. Our team can walk you through the process.
 
-**Overstated deductions.** Expense a restoration and the reverse problem appears. An examiner can reclassify the cost, assess the additional tax, and add interest and potentially an accuracy-related penalty.
-
-**A method change instead of a simple fix.** Treating the same type of spending the wrong way year after year is an impermissible accounting method. Correcting it usually means filing Form 3115 and taking a catch-up adjustment under Section 481(a), not simply amending prior returns. The IRS has automatic change procedures for many of these corrections, but the paperwork is its own project.
-
-**Messy financials.** Lenders and sureties read your balance sheet. A fixed asset schedule that doesn't match reality weakens work-in-progress reporting and makes it harder to explain equipment values when you apply for bonding or a bigger line of credit.
-
-For the general rules on what counts as a deductible business expense, [IRS Publication 535](https://www.irs.gov/publications/p535) is the reference to keep close.
+For general rules on deductible business expenses, [IRS Publication 535](https://www.irs.gov/publications/p535) is a helpful reference.
 
 ## A decision checklist for each invoice
 
