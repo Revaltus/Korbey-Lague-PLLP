@@ -5,7 +5,7 @@ date: 2026-12-28
 content_type: blog
 author: "Kelsey Korbey, CPA"
 excerpt: "One structured 90-minute meeting in the first two weeks of January can settle targets, owner pay, distributions, and major purchases before the year gets busy. Here is a simple agenda for Massachusetts and New Hampshire business owners."
-image: contractor-owners-planning-meeting-blueprints.jpg
+image: korbey-lague-january-business-meeting.png
 image_alt: "Business owners reviewing financial reports and plans around a conference table"
 tags: ["business planning", "owner compensation", "annual planning", "January"]
 categories: [c-cf23ee]
