@@ -1,7 +1,7 @@
 ---
 title: "Repairs vs capital improvements: what to deduct now"
 slug: understanding-the-difference-between-repairs-and-capital-imp
-date: 2026-12-28
+date: 2027-01-01
 content_type: article
 author: "Korbey Lague Team"
 excerpt: "The IRS tangible property regulations decide whether spending is deducted now or recovered over time. Here is a plain-language framework for business owners, plus the safe harbors that simplify smaller purchases."
